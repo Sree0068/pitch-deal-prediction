@@ -131,6 +131,8 @@ The repeat scores and the paired episode-level bootstrap can be rebuilt from
 saved files alone. No Gemini call is made, no model is refitted and no outcome
 is re-joined, so no API key is needed.
 
+To generate fresh Gemini predictions, set GEMINI_API_KEY locally using your own Google AI Studio key.
+
 Tested from a clean copy of this repository on 6 December 2026:
 
 ```powershell
