@@ -1,0 +1,1362 @@
+key,ask,equity,industry
+R-00001,80000,30,Lifestyle/Home
+R-00002,3000000,20,Fitness/Sports/Outdoors
+R-00003,100000,12.5,Health/Wellness
+R-00004,250000,25,Lifestyle/Home
+R-00005,250000,20,Pet Products
+R-00006,100000,5,Fashion/Beauty
+R-00007,10000,10,Uncertain/Other
+R-00008,90000,40,Business Services
+R-00009,400000,10,Lifestyle/Home
+R-00010,150000,10,Fashion/Beauty
+R-00011,250000,10,Lifestyle/Home
+R-00012,150000,25,Fashion/Beauty
+R-00013,50000,15,Children/Education
+R-00014,250000,25,Fitness/Sports/Outdoors
+R-00015,125000,10,Food and Beverage
+R-00016,500000,33,Fitness/Sports/Outdoors
+R-00017,86000,20,Children/Education
+R-00018,800000,8,Food and Beverage
+R-00019,250000,2.5,Food and Beverage
+R-00020,1500000,20,Media/Entertainment
+R-00021,65000,25,Children/Education
+R-00022,500000,5,Lifestyle/Home
+R-00023,100000,20,Fashion/Beauty
+R-00024,100000,10,Food and Beverage
+R-00025,600000,15,Fashion/Beauty
+R-00026,500000,4,Food and Beverage
+R-00027,200000,20,Lifestyle/Home
+R-00028,300000,3,Food and Beverage
+R-00029,250000,8,Technology/Software
+R-00030,500000,5,Fashion/Beauty
+R-00031,125000,10,Children/Education
+R-00032,200000,2.5,Children/Education
+R-00033,200000,10,Fitness/Sports/Outdoors
+R-00034,450000,25,Fashion/Beauty
+R-00035,500000,15,Technology/Software
+R-00036,250000,10,Fashion/Beauty
+R-00037,250000,5,Pet Products
+R-00038,150000,20,Fitness/Sports/Outdoors
+R-00039,400000,5,Green/CleanTech
+R-00040,50000,25,Electronics
+R-00041,200000,10,Business Services
+R-00042,250000,20,Fashion/Beauty
+R-00043,500000,40,Uncertain/Other
+R-00044,50000,25,Fashion/Beauty
+R-00045,300000,10,Fashion/Beauty
+R-00046,500000,5,Business Services
+R-00047,258000,3,Lifestyle/Home
+R-00048,200000,25,Food and Beverage
+R-00049,100000,25,Lifestyle/Home
+R-00050,80000,51,Fashion/Beauty
+R-00051,400000,10,Children/Education
+R-00052,150000,8,Uncertain/Other
+R-00053,300000,10,Lifestyle/Home
+R-00054,500000,2.5,Fashion/Beauty
+R-00055,150000,3.5,Fashion/Beauty
+R-00056,50000,50,Electronics
+R-00057,200000,20,Fashion/Beauty
+R-00058,50000,10,Children/Education
+R-00059,225000,15,Fashion/Beauty
+R-00060,350000,20,Food and Beverage
+R-00061,100000,15,Pet Products
+R-00062,100000,20,Pet Products
+R-00063,400000,4,Children/Education
+R-00064,100000,15,Fitness/Sports/Outdoors
+R-00065,100000,20,Food and Beverage
+R-00066,100000,20,Fitness/Sports/Outdoors
+R-00067,400000,20,Children/Education
+R-00068,50000,20,Food and Beverage
+R-00069,200000,10,Food and Beverage
+R-00070,600000,10,Fitness/Sports/Outdoors
+R-00071,100000,20,Fashion/Beauty
+R-00072,100000,10,Food and Beverage
+R-00073,50000,25,Fashion/Beauty
+R-00074,75000,30,Children/Education
+R-00075,60000,15,Fitness/Sports/Outdoors
+R-00076,375000,5,Food and Beverage
+R-00077,500000,5,Electronics
+R-00078,200000,10,Fitness/Sports/Outdoors
+R-00079,50000,10,Liquor/Alcohol
+R-00080,500000,10,Fitness/Sports/Outdoors
+R-00081,500000,5,Children/Education
+R-00082,150000,5,Automotive
+R-00083,200000,10,Technology/Software
+R-00084,500000,3,Food and Beverage
+R-00085,75000,15,Children/Education
+R-00086,100000,10,Lifestyle/Home
+R-00087,200000,10,Pet Products
+R-00088,1000000,5,Food and Beverage
+R-00089,200000,15,Fitness/Sports/Outdoors
+R-00090,50000,15,Lifestyle/Home
+R-00091,200000,10,Lifestyle/Home
+R-00092,150000,10,Food and Beverage
+R-00093,300000,10,Food and Beverage
+R-00094,499000,9,Pet Products
+R-00095,50000,20,Fitness/Sports/Outdoors
+R-00096,100000,20,Fashion/Beauty
+R-00097,350000,10,Lifestyle/Home
+R-00098,300000,10,Food and Beverage
+R-00099,75000,15,Lifestyle/Home
+R-00100,100000,15,Food and Beverage
+R-00101,250000,10,Fitness/Sports/Outdoors
+R-00102,200000,10,Food and Beverage
+R-00103,500000,10,Food and Beverage
+R-00104,70000,30,Fashion/Beauty
+R-00105,150000,20,Green/CleanTech
+R-00106,100000,15,Children/Education
+R-00107,3000000,10,Health/Wellness
+R-00108,500000,30,Lifestyle/Home
+R-00109,250000,5,Food and Beverage
+R-00110,100000,10,Fitness/Sports/Outdoors
+R-00111,200000,8,Food and Beverage
+R-00112,200000,10,Uncertain/Other
+R-00113,200000,10,Lifestyle/Home
+R-00114,600000,8,Fitness/Sports/Outdoors
+R-00115,400000,10,Technology/Software
+R-00116,360000,6,Fashion/Beauty
+R-00117,500000,20,Fashion/Beauty
+R-00118,500000,5,Lifestyle/Home
+R-00119,100000,8,Children/Education
+R-00120,40000,14,Children/Education
+R-00121,100000,25,Fashion/Beauty
+R-00122,95000,10,Fashion/Beauty
+R-00123,75000,40,Health/Wellness
+R-00124,250000,20,Lifestyle/Home
+R-00125,400000,10,Food and Beverage
+R-00126,500000,2,Liquor/Alcohol
+R-00127,25000,25,Pet Products
+R-00128,400000,10,Technology/Software
+R-00129,1500000,30,Food and Beverage
+R-00130,200000,10,Lifestyle/Home
+R-00131,250000,30,Children/Education
+R-00132,100000,20,Fashion/Beauty
+R-00133,600000,3,Food and Beverage
+R-00134,150000,10,Food and Beverage
+R-00135,300000,7,Lifestyle/Home
+R-00136,25000,20,Food and Beverage
+R-00137,150000,10,Children/Education
+R-00138,150000,15,Food and Beverage
+R-00139,500000,10,Fashion/Beauty
+R-00140,240000,6,Pet Products
+R-00141,85000,12,Lifestyle/Home
+R-00142,50000,25,Pet Products
+R-00143,150000,20,Lifestyle/Home
+R-00144,125000,20,Food and Beverage
+R-00145,150000,20,Children/Education
+R-00146,150000,30,Lifestyle/Home
+R-00147,150000,10,Children/Education
+R-00148,250000,10,Fashion/Beauty
+R-00149,500000,5,Technology/Software
+R-00150,250000,10,Health/Wellness
+R-00151,100000,25,Fashion/Beauty
+R-00152,100000,15,Lifestyle/Home
+R-00153,50000,25,Fashion/Beauty
+R-00154,150000,10,Lifestyle/Home
+R-00155,1000000,5,Food and Beverage
+R-00156,35000,20,Fashion/Beauty
+R-00157,200000,25,Fashion/Beauty
+R-00158,120000,10,Children/Education
+R-00159,275000,11,Food and Beverage
+R-00160,75000,20,Children/Education
+R-00161,30000,25,Lifestyle/Home
+R-00162,500000,5,Media/Entertainment
+R-00163,100000,7,Food and Beverage
+R-00164,200000,7.5,Pet Products
+R-00165,150000,20,Fashion/Beauty
+R-00166,150000,20,Business Services
+R-00167,100000,30,Lifestyle/Home
+R-00168,250000,20,Food and Beverage
+R-00169,150000,15,Media/Entertainment
+R-00170,300000,5,Technology/Software
+R-00171,250000,10,Fashion/Beauty
+R-00172,300000,20,Media/Entertainment
+R-00173,500000,7,Food and Beverage
+R-00174,75000,25,Lifestyle/Home
+R-00175,500000,20,Fitness/Sports/Outdoors
+R-00176,500000,5,Fashion/Beauty
+R-00177,225000,15,Business Services
+R-00178,60000,5,Food and Beverage
+R-00179,1000000,5,Health/Wellness
+R-00180,75000,12,Lifestyle/Home
+R-00181,500000,10,Fashion/Beauty
+R-00182,250000,5,Fitness/Sports/Outdoors
+R-00183,250000,5,Children/Education
+R-00184,300000,15,Fashion/Beauty
+R-00185,100000,40,Lifestyle/Home
+R-00186,150000,20,Pet Products
+R-00187,250000,8,Technology/Software
+R-00188,150000,10,Fashion/Beauty
+R-00189,300000,10,Fashion/Beauty
+R-00190,100000,10,Food and Beverage
+R-00191,50000,10,Lifestyle/Home
+R-00192,1000000,15,Health/Wellness
+R-00193,100000,10,Fashion/Beauty
+R-00194,150000,10,Lifestyle/Home
+R-00195,400000,10,Fitness/Sports/Outdoors
+R-00196,40000,30,Food and Beverage
+R-00197,500000,5,Food and Beverage
+R-00198,200000,5,Technology/Software
+R-00199,500000,10,Food and Beverage
+R-00200,250000,5,Fashion/Beauty
+R-00201,500000,3.5,Business Services
+R-00202,150000,20,Food and Beverage
+R-00203,50000,20,Lifestyle/Home
+R-00204,250000,10,Lifestyle/Home
+R-00205,100000,20,Food and Beverage
+R-00206,150000,6,Fashion/Beauty
+R-00207,200000,20,Food and Beverage
+R-00208,200000,10,Fashion/Beauty
+R-00209,500000,3,Lifestyle/Home
+R-00210,600000,4,Lifestyle/Home
+R-00211,1000000,7.6,Fashion/Beauty
+R-00212,300000,5,Media/Entertainment
+R-00213,150000,20,Technology/Software
+R-00214,75000,20,Fitness/Sports/Outdoors
+R-00215,250000,10,Fitness/Sports/Outdoors
+R-00216,150000,15,Food and Beverage
+R-00217,100000,5,Fashion/Beauty
+R-00218,200000,20,Electronics
+R-00219,500000,15,Children/Education
+R-00220,300000,10,Lifestyle/Home
+R-00221,200000,5,Fashion/Beauty
+R-00222,30000,20,Fashion/Beauty
+R-00223,50000,15,Children/Education
+R-00224,50000,10,Food and Beverage
+R-00225,200000,8,Fashion/Beauty
+R-00226,75000,25,Food and Beverage
+R-00227,100000,10,Lifestyle/Home
+R-00228,150000,10,Food and Beverage
+R-00229,200000,20,Media/Entertainment
+R-00230,2500000,5,Food and Beverage
+R-00231,200000,20,Pet Products
+R-00232,1000000,8,Children/Education
+R-00233,150000,10,Fashion/Beauty
+R-00234,120000,40,Food and Beverage
+R-00235,300000,10,Food and Beverage
+R-00236,80000,15,Lifestyle/Home
+R-00237,250000,20,Fitness/Sports/Outdoors
+R-00238,50000,10,Lifestyle/Home
+R-00239,400000,5,Fashion/Beauty
+R-00240,100000,20,Food and Beverage
+R-00241,500000,4,Food and Beverage
+R-00242,250000,5,Fitness/Sports/Outdoors
+R-00243,200000,10,Lifestyle/Home
+R-00244,100000,17.5,Health/Wellness
+R-00245,400000,15,Lifestyle/Home
+R-00246,300000,3.5,Food and Beverage
+R-00247,300000,10,Fashion/Beauty
+R-00248,100000,20,Lifestyle/Home
+R-00249,250000,17,Pet Products
+R-00250,150000,10,Lifestyle/Home
+R-00251,300000,10,Fashion/Beauty
+R-00252,400000,7,Food and Beverage
+R-00253,200000,10,Health/Wellness
+R-00254,250000,1.5,Fashion/Beauty
+R-00255,200000,15,Fitness/Sports/Outdoors
+R-00256,55000,20,Fashion/Beauty
+R-00257,150000,10,Lifestyle/Home
+R-00258,250000,5,Fashion/Beauty
+R-00259,500000,20,Fashion/Beauty
+R-00260,125000,10,Technology/Software
+R-00261,100000,15,Food and Beverage
+R-00262,80000,20,Health/Wellness
+R-00263,250000,33,Lifestyle/Home
+R-00264,50000,10,Children/Education
+R-00265,50000,25,Fitness/Sports/Outdoors
+R-00266,35000,35,Food and Beverage
+R-00267,200000,10,Fitness/Sports/Outdoors
+R-00268,600000,10,Pet Products
+R-00269,600000,5,Health/Wellness
+R-00270,275000,30,Lifestyle/Home
+R-00271,25000,51,Fitness/Sports/Outdoors
+R-00272,150000,5,Technology/Software
+R-00273,250000,5,Lifestyle/Home
+R-00274,150000,20,Pet Products
+R-00275,300000,10,Food and Beverage
+R-00276,200000,10,Business Services
+R-00277,150000,15,Fitness/Sports/Outdoors
+R-00278,40000,25,Technology/Software
+R-00279,150000,30,Lifestyle/Home
+R-00280,1500000,8,Fitness/Sports/Outdoors
+R-00281,300000,10,Food and Beverage
+R-00282,225000,15,Lifestyle/Home
+R-00283,250000,5,Lifestyle/Home
+R-00284,250000,10,Fashion/Beauty
+R-00285,200000,10,Business Services
+R-00286,55000,12,Fashion/Beauty
+R-00287,300000,15,Automotive
+R-00288,50000,10,Technology/Software
+R-00289,300000,10,Food and Beverage
+R-00290,100000,20,Media/Entertainment
+R-00291,48000,25,Food and Beverage
+R-00292,100000,20,Pet Products
+R-00293,100000,20,Food and Beverage
+R-00294,500000,20,Health/Wellness
+R-00295,100000,5,Fitness/Sports/Outdoors
+R-00296,500000,7,Health/Wellness
+R-00297,150000,10,Fashion/Beauty
+R-00298,500000,10,Fitness/Sports/Outdoors
+R-00299,800000,6,Lifestyle/Home
+R-00300,350000,10,Children/Education
+R-00301,50000,20,Fashion/Beauty
+R-00302,150000,10,Food and Beverage
+R-00303,200000,5,Lifestyle/Home
+R-00304,150000,7.5,Food and Beverage
+R-00305,250000,10,Fitness/Sports/Outdoors
+R-00306,100000,20,Lifestyle/Home
+R-00307,250000,2.5,Children/Education
+R-00308,40000,25,Lifestyle/Home
+R-00309,250000,10,Children/Education
+R-00310,80000,20,Children/Education
+R-00311,150000,10,Children/Education
+R-00312,75000,12,Lifestyle/Home
+R-00313,55000,20,Fashion/Beauty
+R-00314,350000,10,Technology/Software
+R-00315,300000,5,Fashion/Beauty
+R-00316,250000,15,Food and Beverage
+R-00317,500000,2.5,Automotive
+R-00318,125000,20,Fitness/Sports/Outdoors
+R-00319,200000,20,Food and Beverage
+R-00320,325000,10,Lifestyle/Home
+R-00321,100000,51,Pet Products
+R-00322,500000,5,Children/Education
+R-00323,200000,10,Media/Entertainment
+R-00324,500000,8,Fitness/Sports/Outdoors
+R-00325,25000,25,Food and Beverage
+R-00326,1000000,10,Food and Beverage
+R-00327,50000,10,Food and Beverage
+R-00328,500000,5,Technology/Software
+R-00329,75000,20,Food and Beverage
+R-00330,250000,5,Food and Beverage
+R-00331,300000,5,Lifestyle/Home
+R-00332,100000,10,Lifestyle/Home
+R-00333,200000,10,Food and Beverage
+R-00334,125000,20,Fashion/Beauty
+R-00335,250000,10,Pet Products
+R-00336,150000,10,Lifestyle/Home
+R-00337,100000,10,Fashion/Beauty
+R-00338,75000,20,Fashion/Beauty
+R-00339,200000,5,Technology/Software
+R-00340,100000,5,Fitness/Sports/Outdoors
+R-00341,500000,5,Pet Products
+R-00342,100000,14,Lifestyle/Home
+R-00343,180000,18,Food and Beverage
+R-00344,100000,10,Food and Beverage
+R-00345,75000,10,Pet Products
+R-00346,250000,25,Lifestyle/Home
+R-00347,250000,12,Lifestyle/Home
+R-00348,100000,10,Children/Education
+R-00349,300000,15,Pet Products
+R-00350,150000,5,Fitness/Sports/Outdoors
+R-00351,40000,15,Children/Education
+R-00352,200000,5,Fashion/Beauty
+R-00353,100000,15,Fitness/Sports/Outdoors
+R-00354,640000,8,Uncertain/Other
+R-00355,50000,20,Fashion/Beauty
+R-00356,200000,20,Fashion/Beauty
+R-00357,125000,10,Green/CleanTech
+R-00358,150000,15,Lifestyle/Home
+R-00359,80000,20,Fashion/Beauty
+R-00360,100000,10,Children/Education
+R-00361,400000,10,Food and Beverage
+R-00362,500000,10,Fitness/Sports/Outdoors
+R-00363,120000,20,Fitness/Sports/Outdoors
+R-00364,250000,5,Food and Beverage
+R-00365,325000,10,Food and Beverage
+R-00366,1000000,5,Technology/Software
+R-00367,250000,15,Fitness/Sports/Outdoors
+R-00368,50000,10,Food and Beverage
+R-00369,35000,33,Children/Education
+R-00370,75000,15,Food and Beverage
+R-00371,200000,10,Lifestyle/Home
+R-00372,150000,8,Fashion/Beauty
+R-00373,300000,10,Food and Beverage
+R-00374,350000,10,Children/Education
+R-00375,500000,10,Children/Education
+R-00376,250000,6,Children/Education
+R-00377,125000,20,Pet Products
+R-00378,110000,15,Fashion/Beauty
+R-00379,50000,40,Food and Beverage
+R-00380,500000,5,Health/Wellness
+R-00381,2000000,10,Lifestyle/Home
+R-00382,2000000,10,Fitness/Sports/Outdoors
+R-00383,750000,5,Food and Beverage
+R-00384,50000,10,Fashion/Beauty
+R-00385,500000,2,Pet Products
+R-00386,400000,10,Health/Wellness
+R-00387,200000,20,Pet Products
+R-00388,300000,10,Food and Beverage
+R-00389,200000,15,Media/Entertainment
+R-00390,200000,12.5,Fitness/Sports/Outdoors
+R-00391,50000,25,Travel
+R-00392,500000,5,Fashion/Beauty
+R-00393,500000,5,Food and Beverage
+R-00394,150000,15,Food and Beverage
+R-00395,500000,10,Health/Wellness
+R-00396,300000,40,Food and Beverage
+R-00397,250000,10,Health/Wellness
+R-00398,200000,20,Business Services
+R-00399,100000,20,Fashion/Beauty
+R-00400,100000,30,Fashion/Beauty
+R-00401,150000,7,Food and Beverage
+R-00402,100000,20,Lifestyle/Home
+R-00403,200000,10,Fashion/Beauty
+R-00404,150000,10,Fitness/Sports/Outdoors
+R-00405,1200000,10,Business Services
+R-00406,300000,25,Fashion/Beauty
+R-00407,100000,20,Fitness/Sports/Outdoors
+R-00408,250000,4,Pet Products
+R-00409,100000,5,Lifestyle/Home
+R-00410,200000,20,Fitness/Sports/Outdoors
+R-00411,2000000,13.5,Technology/Software
+R-00412,400000,20,Food and Beverage
+R-00413,50000,15,Food and Beverage
+R-00414,150000,15,Electronics
+R-00415,75000,25,Food and Beverage
+R-00416,500000,4,Lifestyle/Home
+R-00417,150000,10,Fitness/Sports/Outdoors
+R-00418,80000,10,Fashion/Beauty
+R-00419,650000,5,Fitness/Sports/Outdoors
+R-00420,750000,5,Lifestyle/Home
+R-00421,250000,10,Food and Beverage
+R-00422,250000,10,Uncertain/Other
+R-00423,300000,10,Lifestyle/Home
+R-00424,250000,10,Health/Wellness
+R-00425,35000,25,Children/Education
+R-00426,500000,10,Lifestyle/Home
+R-00427,150000,15,Fashion/Beauty
+R-00428,200000,10,Food and Beverage
+R-00429,500000,6,Children/Education
+R-00430,300000,10,Food and Beverage
+R-00431,200000,15,Lifestyle/Home
+R-00432,100000,10,Fashion/Beauty
+R-00433,150000,33,Pet Products
+R-00434,150000,10,Food and Beverage
+R-00435,300000,10,Uncertain/Other
+R-00436,100000,20,Electronics
+R-00437,500000,20,Fitness/Sports/Outdoors
+R-00438,30000,20,Children/Education
+R-00439,500000,10,Media/Entertainment
+R-00440,10000,25,Technology/Software
+R-00441,50000,10,Media/Entertainment
+R-00442,150000,15,Children/Education
+R-00443,300000,10,Uncertain/Other
+R-00444,300000,5,Food and Beverage
+R-00445,85000,20,Fitness/Sports/Outdoors
+R-00446,250000,15,Children/Education
+R-00447,100000,10,Uncertain/Other
+R-00448,200000,13,Lifestyle/Home
+R-00449,250000,20,Fitness/Sports/Outdoors
+R-00450,50000,20,Automotive
+R-00451,300000,10,Lifestyle/Home
+R-00452,200000,10,Food and Beverage
+R-00453,150000,10,Health/Wellness
+R-00454,250000,10,Technology/Software
+R-00455,400000,7,Food and Beverage
+R-00456,200000,10,Lifestyle/Home
+R-00457,200000,10,Technology/Software
+R-00458,500000,10,Children/Education
+R-00459,150000,15,Children/Education
+R-00460,350000,8,Food and Beverage
+R-00461,250000,10,Technology/Software
+R-00462,150000,10,Lifestyle/Home
+R-00463,800000,8,Lifestyle/Home
+R-00464,150000,35,Food and Beverage
+R-00465,700000,70,Fitness/Sports/Outdoors
+R-00466,50000,25,Business Services
+R-00467,100000,15,Fashion/Beauty
+R-00468,100000,20,Food and Beverage
+R-00469,50000,20,Fashion/Beauty
+R-00470,750000,7.5,Lifestyle/Home
+R-00471,200000,10,Food and Beverage
+R-00472,600000,5,Business Services
+R-00473,300000,10,Fashion/Beauty
+R-00474,250000,15,Fashion/Beauty
+R-00475,75000,25,Lifestyle/Home
+R-00476,150000,20,Uncertain/Other
+R-00477,400000,4,Technology/Software
+R-00478,80000,15,Food and Beverage
+R-00479,100000,5,Lifestyle/Home
+R-00480,300000,10,Lifestyle/Home
+R-00481,250000,5,Pet Products
+R-00482,250000,20,Food and Beverage
+R-00483,300000,15,Food and Beverage
+R-00484,70000,30,Fashion/Beauty
+R-00485,600000,15,Food and Beverage
+R-00486,750000,10,Travel
+R-00487,200000,8,Food and Beverage
+R-00488,400000,16,Fitness/Sports/Outdoors
+R-00489,200000,8,Fashion/Beauty
+R-00490,400000,15,Business Services
+R-00491,50000,20,Health/Wellness
+R-00492,100000,10,Liquor/Alcohol
+R-00493,250000,5,Lifestyle/Home
+R-00494,100000,10,Technology/Software
+R-00495,250000,10,Fashion/Beauty
+R-00496,300000,10,Health/Wellness
+R-00497,300000,10,Lifestyle/Home
+R-00498,300000,8,Fashion/Beauty
+R-00499,500000,4.5,Food and Beverage
+R-00500,75000,12.5,Lifestyle/Home
+R-00501,75000,18,Children/Education
+R-00502,100000,5,Food and Beverage
+R-00503,200000,10,Lifestyle/Home
+R-00504,300000,10,Lifestyle/Home
+R-00505,250000,10,Lifestyle/Home
+R-00506,200000,20,Technology/Software
+R-00507,250000,5,Food and Beverage
+R-00508,250000,3,Fashion/Beauty
+R-00509,400000,5,Uncertain/Other
+R-00510,550000,15,Lifestyle/Home
+R-00511,450000,10,Food and Beverage
+R-00512,250000,5,Children/Education
+R-00513,150000,15,Fashion/Beauty
+R-00514,150000,10,Food and Beverage
+R-00515,200000,20,Fashion/Beauty
+R-00516,200000,20,Food and Beverage
+R-00517,75000,10,Lifestyle/Home
+R-00518,425000,10,Fashion/Beauty
+R-00519,100000,10,Lifestyle/Home
+R-00520,50000,5,Technology/Software
+R-00521,200000,10,Food and Beverage
+R-00522,100000,10,Children/Education
+R-00523,500000,5,Health/Wellness
+R-00524,500000,30,Fashion/Beauty
+R-00525,200000,10,Automotive
+R-00526,100000,15,Children/Education
+R-00527,550000,5,Pet Products
+R-00528,225000,10,Fitness/Sports/Outdoors
+R-00529,500000,10,Lifestyle/Home
+R-00530,160000,20,Food and Beverage
+R-00531,100000,20,Lifestyle/Home
+R-00532,750000,20,Food and Beverage
+R-00533,150000,25,Food and Beverage
+R-00534,300000,10,Technology/Software
+R-00535,400000,6,Pet Products
+R-00536,100000,10,Business Services
+R-00537,125000,15,Food and Beverage
+R-00538,200000,10,Travel
+R-00539,75000,15,Fitness/Sports/Outdoors
+R-00540,200000,10,Food and Beverage
+R-00541,300000,10,Lifestyle/Home
+R-00542,500000,5,Media/Entertainment
+R-00543,300000,5,Food and Beverage
+R-00544,75000,20,Fashion/Beauty
+R-00545,400000,10,Lifestyle/Home
+R-00546,2000000,5,Food and Beverage
+R-00547,600000,7.5,Food and Beverage
+R-00548,50000,20,Lifestyle/Home
+R-00549,150000,15,Fashion/Beauty
+R-00550,30000,30,Fashion/Beauty
+R-00551,300000,10,Health/Wellness
+R-00552,400000,10,Health/Wellness
+R-00553,25000,15,Pet Products
+R-00554,90000,20,Children/Education
+R-00555,75000,20,Fashion/Beauty
+R-00556,250000,5,Children/Education
+R-00557,250000,10,Food and Beverage
+R-00558,500000,10,Lifestyle/Home
+R-00559,1000000,12,Food and Beverage
+R-00560,300000,10,Food and Beverage
+R-00561,500000,2.5,Health/Wellness
+R-00562,150000,10,Business Services
+R-00563,120000,10,Lifestyle/Home
+R-00564,350000,10,Media/Entertainment
+R-00565,500000,8,Liquor/Alcohol
+R-00566,150000,15,Uncertain/Other
+R-00567,50000,10,Fashion/Beauty
+R-00568,160000,20,Electronics
+R-00569,250000,15,Food and Beverage
+R-00570,400000,10,Food and Beverage
+R-00571,100000,20,Food and Beverage
+R-00572,260000,10,Children/Education
+R-00573,100000,10,Food and Beverage
+R-00574,250000,20,Fashion/Beauty
+R-00575,150000,5,Fashion/Beauty
+R-00576,375000,15,Fashion/Beauty
+R-00577,100000,25,Fashion/Beauty
+R-00578,150000,10,Children/Education
+R-00579,300000,10,Food and Beverage
+R-00580,57000,30,Fashion/Beauty
+R-00581,200000,10,Health/Wellness
+R-00582,175000,10,Children/Education
+R-00583,75000,15,Lifestyle/Home
+R-00584,50000,20,Lifestyle/Home
+R-00585,300000,10,Technology/Software
+R-00586,250000,5,Food and Beverage
+R-00587,150000,15,Technology/Software
+R-00588,460000,10,Fashion/Beauty
+R-00589,1000000,10,Food and Beverage
+R-00590,110000,15,Lifestyle/Home
+R-00591,80000,25,Lifestyle/Home
+R-00592,500000,20,Fitness/Sports/Outdoors
+R-00593,500000,20,Food and Beverage
+R-00594,1500000,5,Food and Beverage
+R-00595,300000,10,Technology/Software
+R-00596,200000,5,Food and Beverage
+R-00597,100000,20,Food and Beverage
+R-00598,100000,10,Children/Education
+R-00599,375000,5,Lifestyle/Home
+R-00600,150000,25,Fashion/Beauty
+R-00601,270000,2,Lifestyle/Home
+R-00602,500000,5,Health/Wellness
+R-00603,300000,10,Children/Education
+R-00604,30000,35,Fashion/Beauty
+R-00605,500000,5,Fitness/Sports/Outdoors
+R-00606,50000,5,Food and Beverage
+R-00607,150000,10,Fashion/Beauty
+R-00608,200000,20,Fitness/Sports/Outdoors
+R-00609,80000,20,Fashion/Beauty
+R-00610,100000,10,Fashion/Beauty
+R-00611,150000,10,Lifestyle/Home
+R-00612,25000,20,Fashion/Beauty
+R-00613,400000,10,Lifestyle/Home
+R-00614,300000,10,Green/CleanTech
+R-00615,100000,5,Fashion/Beauty
+R-00616,250000,5,Food and Beverage
+R-00617,75000,10,Fashion/Beauty
+R-00618,125000,20,Food and Beverage
+R-00619,350000,5,Lifestyle/Home
+R-00620,125000,10,Media/Entertainment
+R-00621,500000,5,Food and Beverage
+R-00622,300000,20,Fitness/Sports/Outdoors
+R-00623,150000,15,Children/Education
+R-00624,900000,2,Fitness/Sports/Outdoors
+R-00625,75000,15,Children/Education
+R-00626,65000,10,Fitness/Sports/Outdoors
+R-00627,250000,10,Automotive
+R-00628,200000,10,Fashion/Beauty
+R-00629,350000,10,Fashion/Beauty
+R-00630,300000,5,Food and Beverage
+R-00631,50000,20,Fashion/Beauty
+R-00632,30000,15,Children/Education
+R-00633,1000000,3,Food and Beverage
+R-00634,250000,10,Food and Beverage
+R-00635,300000,15,Business Services
+R-00636,200000,20,Lifestyle/Home
+R-00637,300000,20,Fitness/Sports/Outdoors
+R-00638,200000,8,Food and Beverage
+R-00639,400000,7,Green/CleanTech
+R-00640,325000,5,Health/Wellness
+R-00641,200000,8,Fitness/Sports/Outdoors
+R-00642,500000,5,Food and Beverage
+R-00643,185000,8,Food and Beverage
+R-00644,100000,25,Food and Beverage
+R-00645,400000,10,Food and Beverage
+R-00646,200000,15,Business Services
+R-00647,460000,10,Food and Beverage
+R-00648,500000,10,Food and Beverage
+R-00649,200000,15,Food and Beverage
+R-00650,200000,4,Technology/Software
+R-00651,125000,20,Children/Education
+R-00652,400000,10,Food and Beverage
+R-00653,500000,5,Fitness/Sports/Outdoors
+R-00654,150000,10,Lifestyle/Home
+R-00655,100000,10,Fitness/Sports/Outdoors
+R-00656,150000,15,Children/Education
+R-00657,50000,10,Lifestyle/Home
+R-00658,125000,25,Food and Beverage
+R-00659,750000,5,Pet Products
+R-00660,300000,15,Food and Beverage
+R-00661,50000,15,Fashion/Beauty
+R-00662,500000,8,Technology/Software
+R-00663,150000,15,Fashion/Beauty
+R-00664,750000,10,Health/Wellness
+R-00665,1000000,5,Technology/Software
+R-00666,250000,15,Travel
+R-00667,150000,10,Health/Wellness
+R-00668,400000,10,Children/Education
+R-00669,250000,5,Food and Beverage
+R-00670,300000,15,Fashion/Beauty
+R-00671,80000,20,Fashion/Beauty
+R-00672,1000000,5,Food and Beverage
+R-00673,180000,20,Fitness/Sports/Outdoors
+R-00674,1400000,5,Lifestyle/Home
+R-00675,600000,5,Fashion/Beauty
+R-00676,300000,15,Media/Entertainment
+R-00677,150000,15,Food and Beverage
+R-00678,100000,10,Pet Products
+R-00679,300000,5,Fitness/Sports/Outdoors
+R-00680,250000,10,Health/Wellness
+R-00681,400000,10,Lifestyle/Home
+R-00682,500000,10,Food and Beverage
+R-00683,500000,15,Fashion/Beauty
+R-00684,250000,5,Uncertain/Other
+R-00685,100000,20,Fitness/Sports/Outdoors
+R-00686,500000,2.5,Lifestyle/Home
+R-00687,100000,20,Uncertain/Other
+R-00688,100000,10,Fashion/Beauty
+R-00689,100000,10,Technology/Software
+R-00690,75000,10,Liquor/Alcohol
+R-00691,200000,20,Fashion/Beauty
+R-00692,500000,10,Automotive
+R-00693,250000,10,Fitness/Sports/Outdoors
+R-00694,400000,6.5,Lifestyle/Home
+R-00695,200000,15,Automotive
+R-00696,225000,25,Lifestyle/Home
+R-00697,100000,2,Business Services
+R-00698,1000000,10,Fitness/Sports/Outdoors
+R-00699,250000,10,Lifestyle/Home
+R-00700,150000,15,Food and Beverage
+R-00701,200000,15,Lifestyle/Home
+R-00702,100000,10,Travel
+R-00703,500000,20,Technology/Software
+R-00704,250000,20,Fitness/Sports/Outdoors
+R-00705,200000,30,Health/Wellness
+R-00706,300000,5,Fashion/Beauty
+R-00707,100000,10,Technology/Software
+R-00708,150000,10,Fashion/Beauty
+R-00709,300000,15,Children/Education
+R-00710,150000,10,Lifestyle/Home
+R-00711,150000,20,Children/Education
+R-00712,150000,25,Pet Products
+R-00713,120000,25,Fitness/Sports/Outdoors
+R-00714,75000,25,Food and Beverage
+R-00715,25000,5,Lifestyle/Home
+R-00716,300000,12,Food and Beverage
+R-00717,250000,15,Business Services
+R-00718,400000,10,Food and Beverage
+R-00719,200000,20,Food and Beverage
+R-00720,50000,25,Fitness/Sports/Outdoors
+R-00721,500000,10,Health/Wellness
+R-00722,250000,7.5,Technology/Software
+R-00723,250000,10,Fashion/Beauty
+R-00724,100000,10,Pet Products
+R-00725,500000,3.1,Liquor/Alcohol
+R-00726,300000,10,Pet Products
+R-00727,90000,10,Technology/Software
+R-00728,1500000,5,Children/Education
+R-00729,800000,10,Health/Wellness
+R-00730,50000,20,Food and Beverage
+R-00731,200000,20,Children/Education
+R-00732,175000,15,Fitness/Sports/Outdoors
+R-00733,150000,10,Fitness/Sports/Outdoors
+R-00734,100000,10,Children/Education
+R-00735,200000,25,Fitness/Sports/Outdoors
+R-00736,500000,12.5,Health/Wellness
+R-00737,54000,26,Electronics
+R-00738,25000,15,Uncertain/Other
+R-00739,500000,10,Children/Education
+R-00740,100000,10,Lifestyle/Home
+R-00741,1500000,10,Electronics
+R-00742,300000,10,Fashion/Beauty
+R-00743,200000,10,Fashion/Beauty
+R-00744,300000,15,Fitness/Sports/Outdoors
+R-00745,50000,13,Lifestyle/Home
+R-00746,50000,100,Food and Beverage
+R-00747,30000,15,Fashion/Beauty
+R-00748,500000,30,Food and Beverage
+R-00749,100000,10,Lifestyle/Home
+R-00750,200000,10,Electronics
+R-00751,50000,50,Lifestyle/Home
+R-00752,300000,7,Health/Wellness
+R-00753,500000,10,Lifestyle/Home
+R-00754,50000,20,Pet Products
+R-00755,100000,10,Lifestyle/Home
+R-00756,100000,10,Lifestyle/Home
+R-00757,200000,8,Lifestyle/Home
+R-00758,100000,10,Children/Education
+R-00759,55000,25,Children/Education
+R-00760,140000,15,Fitness/Sports/Outdoors
+R-00761,500000,5,Food and Beverage
+R-00762,200000,25,Fashion/Beauty
+R-00763,100000,10,Pet Products
+R-00764,200000,10,Lifestyle/Home
+R-00765,100000,10,Lifestyle/Home
+R-00766,500000,5,Technology/Software
+R-00767,400000,5,Lifestyle/Home
+R-00768,250000,3,Fitness/Sports/Outdoors
+R-00769,100000,20,Children/Education
+R-00770,100000,10,Children/Education
+R-00771,450000,15,Fashion/Beauty
+R-00772,350000,5,Food and Beverage
+R-00773,200000,10,Food and Beverage
+R-00774,600000,7,Fashion/Beauty
+R-00775,250000,5,Children/Education
+R-00776,250000,10,Food and Beverage
+R-00777,90000,15,Lifestyle/Home
+R-00778,60000,5,Children/Education
+R-00779,100000,15,Health/Wellness
+R-00780,100000,10,Lifestyle/Home
+R-00781,100000,20,Fashion/Beauty
+R-00782,100000,20,Fitness/Sports/Outdoors
+R-00783,1000000,15,Technology/Software
+R-00784,200000,5,Fitness/Sports/Outdoors
+R-00785,80000,20,Health/Wellness
+R-00786,85000,10,Fashion/Beauty
+R-00787,100000,20,Media/Entertainment
+R-00788,1000000,6,Business Services
+R-00789,350000,15,Children/Education
+R-00790,500000,2.5,Technology/Software
+R-00791,160000,10,Fitness/Sports/Outdoors
+R-00792,350000,7,Lifestyle/Home
+R-00793,75000,20,Health/Wellness
+R-00794,300000,10,Food and Beverage
+R-00795,50000,20,Food and Beverage
+R-00796,100000,33,Lifestyle/Home
+R-00797,2000000,10,Media/Entertainment
+R-00798,100000,10,Pet Products
+R-00799,2000000,10,Electronics
+R-00800,500000,5,Uncertain/Other
+R-00801,350000,2.5,Lifestyle/Home
+R-00802,50000,20,Fashion/Beauty
+R-00803,250000,7,Food and Beverage
+R-00804,150000,15,Lifestyle/Home
+R-00805,125000,20,Fashion/Beauty
+R-00806,60000,30,Children/Education
+R-00807,600000,12,Food and Beverage
+R-00808,700000,10,Lifestyle/Home
+R-00809,250000,3,Children/Education
+R-00810,350000,10,Food and Beverage
+R-00811,500000,10,Fashion/Beauty
+R-00812,500000,5,Food and Beverage
+R-00813,100000,15,Fitness/Sports/Outdoors
+R-00814,100000,5,Lifestyle/Home
+R-00815,100000,15,Fashion/Beauty
+R-00816,150000,20,Children/Education
+R-00817,100000,15,Fashion/Beauty
+R-00818,50000,10,Lifestyle/Home
+R-00819,60000,15,Children/Education
+R-00820,150000,20,Food and Beverage
+R-00821,300000,20,Technology/Software
+R-00822,500000,15,Food and Beverage
+R-00823,40000,40,Lifestyle/Home
+R-00824,500000,5,Media/Entertainment
+R-00825,250000,10,Lifestyle/Home
+R-00826,100000,15,Health/Wellness
+R-00827,110000,10,Children/Education
+R-00828,60000,10,Food and Beverage
+R-00829,250000,5,Fitness/Sports/Outdoors
+R-00830,350000,10,Lifestyle/Home
+R-00831,500000,5,Fashion/Beauty
+R-00832,500000,7,Technology/Software
+R-00833,150000,5,Food and Beverage
+R-00834,150000,10,Fitness/Sports/Outdoors
+R-00835,1000000,10,Green/CleanTech
+R-00836,100000,30,Fashion/Beauty
+R-00837,600000,5,Fashion/Beauty
+R-00838,300000,10,Food and Beverage
+R-00839,250000,10,Food and Beverage
+R-00840,50000,12,Fitness/Sports/Outdoors
+R-00841,350000,4,Food and Beverage
+R-00842,150000,10,Children/Education
+R-00843,125000,5,Health/Wellness
+R-00844,200000,20,Fitness/Sports/Outdoors
+R-00845,100000,5,Children/Education
+R-00846,25000,10,Pet Products
+R-00847,50000,15,Fitness/Sports/Outdoors
+R-00848,250000,5,Fashion/Beauty
+R-00849,200000,10,Children/Education
+R-00850,150000,10,Technology/Software
+R-00851,155000,10,Children/Education
+R-00852,400000,8,Fitness/Sports/Outdoors
+R-00853,250000,20,Food and Beverage
+R-00854,400000,16,Liquor/Alcohol
+R-00855,200000,5,Fashion/Beauty
+R-00856,200000,10,Fashion/Beauty
+R-00857,200000,15,Lifestyle/Home
+R-00858,500000,25,Fashion/Beauty
+R-00859,75000,20,Children/Education
+R-00860,40000,20,Lifestyle/Home
+R-00861,150000,10,Fashion/Beauty
+R-00862,400000,10,Health/Wellness
+R-00863,1500000,15,Lifestyle/Home
+R-00864,500000,33,Technology/Software
+R-00865,400000,15,Fashion/Beauty
+R-00866,150000,10,Lifestyle/Home
+R-00867,500000,10,Lifestyle/Home
+R-00868,150000,20,Fitness/Sports/Outdoors
+R-00869,200000,30,Health/Wellness
+R-00870,200000,10,Food and Beverage
+R-00871,250000,20,Children/Education
+R-00872,150000,10,Fashion/Beauty
+R-00873,200000,10,Uncertain/Other
+R-00874,500000,35,Food and Beverage
+R-00875,105000,20,Food and Beverage
+R-00876,500000,2,Food and Beverage
+R-00877,50000,30,Health/Wellness
+R-00878,125000,5,Fashion/Beauty
+R-00879,20000,20,Health/Wellness
+R-00880,150000,5,Pet Products
+R-00881,250000,5,Health/Wellness
+R-00882,200000,5,Fashion/Beauty
+R-00883,500000,5,Fitness/Sports/Outdoors
+R-00884,150000,5,Fitness/Sports/Outdoors
+R-00885,250000,15,Fitness/Sports/Outdoors
+R-00886,300000,20,Fashion/Beauty
+R-00887,200000,12.5,Technology/Software
+R-00888,1000000,6,Business Services
+R-00889,2500000,10,Food and Beverage
+R-00890,50000,50,Children/Education
+R-00891,200000,20,Food and Beverage
+R-00892,350000,10,Children/Education
+R-00893,100000,10,Fitness/Sports/Outdoors
+R-00894,400000,10,Lifestyle/Home
+R-00895,500000,10,Food and Beverage
+R-00896,200000,10,Food and Beverage
+R-00897,300000,10,Children/Education
+R-00898,650000,5,Media/Entertainment
+R-00899,80000,15,Children/Education
+R-00900,2000000,22,Green/CleanTech
+R-00901,250000,10,Pet Products
+R-00902,50000,30,Food and Beverage
+R-00903,400000,10,Food and Beverage
+R-00904,500000,15,Technology/Software
+R-00905,175000,5,Children/Education
+R-00906,150000,18,Fashion/Beauty
+R-00907,75000,15,Food and Beverage
+R-00908,375000,8,Fitness/Sports/Outdoors
+R-00909,600000,10,Food and Beverage
+R-00910,100000,15,Food and Beverage
+R-00911,250000,10,Food and Beverage
+R-00912,75000,15,Business Services
+R-00913,750000,4,Fitness/Sports/Outdoors
+R-00914,60000,20,Pet Products
+R-00915,375000,5,Health/Wellness
+R-00916,250000,12,Lifestyle/Home
+R-00917,250000,10,Food and Beverage
+R-00918,100000,10,Lifestyle/Home
+R-00919,500000,5,Lifestyle/Home
+R-00920,50000,20,Food and Beverage
+R-00921,120000,20,Fitness/Sports/Outdoors
+R-00922,100000,20,Lifestyle/Home
+R-00923,100000,20,Children/Education
+R-00924,500000,5,Pet Products
+R-00925,100000,10,Lifestyle/Home
+R-00926,200000,20,Fashion/Beauty
+R-00927,40000,15,Lifestyle/Home
+R-00928,200000,5,Food and Beverage
+R-00929,300000,10,Liquor/Alcohol
+R-00930,75000,15,Lifestyle/Home
+R-00931,250000,10,Children/Education
+R-00932,500000,2,Food and Beverage
+R-00933,300000,4,Fashion/Beauty
+R-00934,100000,20,Fashion/Beauty
+R-00935,50000,10,Food and Beverage
+R-00936,750000,4,Lifestyle/Home
+R-00937,300000,7.5,Technology/Software
+R-00938,125000,15,Fitness/Sports/Outdoors
+R-00939,100000,25,Food and Beverage
+R-00940,300000,15,Fashion/Beauty
+R-00941,100000,6,Fashion/Beauty
+R-00942,800000,10,Lifestyle/Home
+R-00943,150000,30,Fitness/Sports/Outdoors
+R-00944,500000,10,Fitness/Sports/Outdoors
+R-00945,25000,20,Lifestyle/Home
+R-00946,500000,12,Fitness/Sports/Outdoors
+R-00947,500000,5,Fitness/Sports/Outdoors
+R-00948,350000,7,Children/Education
+R-00949,500000,10,Technology/Software
+R-00950,150000,10,Fitness/Sports/Outdoors
+R-00951,200000,15,Food and Beverage
+R-00952,300000,5,Business Services
+R-00953,275000,5,Food and Beverage
+R-00954,200000,5,Technology/Software
+R-00955,400000,20,Uncertain/Other
+R-00956,150000,5,Lifestyle/Home
+R-00957,300000,7.5,Fitness/Sports/Outdoors
+R-00958,250000,6,Food and Beverage
+R-00959,150000,20,Fashion/Beauty
+R-00960,150000,20,Technology/Software
+R-00961,125000,10,Children/Education
+R-00962,200000,10,Lifestyle/Home
+R-00963,250000,25,Food and Beverage
+R-00964,600000,6,Business Services
+R-00965,250000,10,Health/Wellness
+R-00966,300000,15,Pet Products
+R-00967,100000,10,Business Services
+R-00968,60000,20,Lifestyle/Home
+R-00969,500000,4,Liquor/Alcohol
+R-00970,300000,10,Media/Entertainment
+R-00971,175000,15,Lifestyle/Home
+R-00972,150000,5,Food and Beverage
+R-00973,105000,30,Fashion/Beauty
+R-00974,75000,20,Food and Beverage
+R-00975,50000,15,Fitness/Sports/Outdoors
+R-00976,300000,12,Lifestyle/Home
+R-00977,375000,15,Fashion/Beauty
+R-00978,250000,10,Electronics
+R-00979,100000,10,Fashion/Beauty
+R-00980,250000,33,Food and Beverage
+R-00981,75000,20,Lifestyle/Home
+R-00982,600000,2,Lifestyle/Home
+R-00983,50000,25,Lifestyle/Home
+R-00984,150000,25,Food and Beverage
+R-00985,130000,8,Food and Beverage
+R-00986,1000000,3.5,Fitness/Sports/Outdoors
+R-00987,90000,25,Lifestyle/Home
+R-00988,50000,15,Food and Beverage
+R-00989,300000,5,Technology/Software
+R-00990,300000,10,Food and Beverage
+R-00991,200000,6,Lifestyle/Home
+R-00992,300000,5,Lifestyle/Home
+R-00993,350000,15,Electronics
+R-00994,45000,15,Automotive
+R-00995,500000,2,Automotive
+R-00996,1200000,5,Health/Wellness
+R-00997,100000,10,Lifestyle/Home
+R-00998,1000000,10,Technology/Software
+R-00999,50000,20,Food and Beverage
+R-01000,50000,10,Food and Beverage
+R-01001,50000,10,Business Services
+R-01002,100000,10,Fashion/Beauty
+R-01003,200000,10,Children/Education
+R-01004,250000,20,Fashion/Beauty
+R-01005,200000,20,Automotive
+R-01006,500000,10,Electronics
+R-01007,400000,5,Children/Education
+R-01008,500000,5,Fitness/Sports/Outdoors
+R-01009,180000,45,Fashion/Beauty
+R-01010,500000,10,Lifestyle/Home
+R-01011,30000,25,Lifestyle/Home
+R-01012,100000,20,Lifestyle/Home
+R-01013,200000,10,Children/Education
+R-01014,500000,40,Travel
+R-01015,500000,10,Lifestyle/Home
+R-01016,90000,10,Lifestyle/Home
+R-01017,150000,7.5,Lifestyle/Home
+R-01018,1250000,5,Food and Beverage
+R-01019,300000,5,Business Services
+R-01020,250000,30,Food and Beverage
+R-01021,150000,5,Fashion/Beauty
+R-01022,500000,7.5,Fashion/Beauty
+R-01023,350000,5,Food and Beverage
+R-01024,250000,10,Food and Beverage
+R-01025,175000,5,Fashion/Beauty
+R-01026,150000,10,Food and Beverage
+R-01027,400000,25,Lifestyle/Home
+R-01028,50000,20,Food and Beverage
+R-01029,100000,50,Lifestyle/Home
+R-01030,225000,2.5,Fashion/Beauty
+R-01031,50000,25,Fashion/Beauty
+R-01032,150000,20,Electronics
+R-01033,300000,10,Travel
+R-01034,75000,20,Food and Beverage
+R-01035,50000,20,Food and Beverage
+R-01036,300000,15,Lifestyle/Home
+R-01037,160000,20,Lifestyle/Home
+R-01038,150000,15,Uncertain/Other
+R-01039,500000,5,Food and Beverage
+R-01040,212000,10,Lifestyle/Home
+R-01041,75000,10,Media/Entertainment
+R-01042,750000,40,Media/Entertainment
+R-01043,200000,5,Fitness/Sports/Outdoors
+R-01044,100000,10,Lifestyle/Home
+R-01045,75000,10,Fashion/Beauty
+R-01046,200000,20,Children/Education
+R-01047,200000,10,Fashion/Beauty
+R-01048,50000,10,Pet Products
+R-01049,40000,33,Lifestyle/Home
+R-01050,600000,25,Green/CleanTech
+R-01051,500000,10,Food and Beverage
+R-01052,200000,10,Food and Beverage
+R-01053,750000,7.5,Health/Wellness
+R-01054,100000,10,Fashion/Beauty
+R-01055,100000,30,Lifestyle/Home
+R-01056,100000,16,Lifestyle/Home
+R-01057,75000,10,Health/Wellness
+R-01058,75000,25,Food and Beverage
+R-01059,50000,25,Fashion/Beauty
+R-01060,400000,5,Food and Beverage
+R-01061,150000,35,Fashion/Beauty
+R-01062,100000,20,Pet Products
+R-01063,100000,10,Food and Beverage
+R-01064,2500000,10,Fashion/Beauty
+R-01065,100000,5,Health/Wellness
+R-01066,90000,5,Fashion/Beauty
+R-01067,50000,10,Media/Entertainment
+R-01068,725000,10,Media/Entertainment
+R-01069,60000,20,Fashion/Beauty
+R-01070,200000,10,Technology/Software
+R-01071,400000,20,Children/Education
+R-01072,200000,10,Pet Products
+R-01073,125000,20,Children/Education
+R-01074,120000,20,Lifestyle/Home
+R-01075,300000,5,Fashion/Beauty
+R-01076,50000,15,Food and Beverage
+R-01077,50000,5,Fashion/Beauty
+R-01078,150000,10,Pet Products
+R-01079,100000,10,Automotive
+R-01080,500000,1,Health/Wellness
+R-01081,350000,25,Fashion/Beauty
+R-01082,100000,10,Food and Beverage
+R-01083,75000,12,Fashion/Beauty
+R-01084,250000,2.5,Pet Products
+R-01085,100000,25,Automotive
+R-01086,100000,20,Technology/Software
+R-01087,175000,10,Fashion/Beauty
+R-01088,125000,20,Lifestyle/Home
+R-01089,50000,20,Fitness/Sports/Outdoors
+R-01090,55000,5,Food and Beverage
+R-01091,150000,20,Lifestyle/Home
+R-01092,50000,30,Fitness/Sports/Outdoors
+R-01093,250000,20,Food and Beverage
+R-01094,150000,15,Fitness/Sports/Outdoors
+R-01095,200000,20,Health/Wellness
+R-01096,300000,5,Food and Beverage
+R-01097,200000,25,Food and Beverage
+R-01098,100000,5,Automotive
+R-01099,300000,10,Fashion/Beauty
+R-01100,250000,7.5,Food and Beverage
+R-01101,150000,5,Food and Beverage
+R-01102,150000,10,Fitness/Sports/Outdoors
+R-01103,1000000,2,Health/Wellness
+R-01104,200000,29,Fashion/Beauty
+R-01105,150000,15,Fitness/Sports/Outdoors
+R-01106,75000,5,Fashion/Beauty
+R-01107,400000,5,Lifestyle/Home
+R-01108,100000,10,Lifestyle/Home
+R-01109,625000,5,Lifestyle/Home
+R-01110,150000,15,Fashion/Beauty
+R-01111,150000,20,Food and Beverage
+R-01112,200000,10,Food and Beverage
+R-01113,200000,3,Food and Beverage
+R-01114,500000,5,Fashion/Beauty
+R-01115,400000,5,Fashion/Beauty
+R-01116,500000,10,Uncertain/Other
+R-01117,150000,15,Lifestyle/Home
+R-01118,300000,5,Health/Wellness
+R-01119,50000,20,Uncertain/Other
+R-01120,250000,10,Fitness/Sports/Outdoors
+R-01121,60000,20,Fitness/Sports/Outdoors
+R-01122,500000,10,Lifestyle/Home
+R-01123,50000,25,Fashion/Beauty
+R-01124,150000,10,Food and Beverage
+R-01125,300000,20,Technology/Software
+R-01126,500000,5,Business Services
+R-01127,300000,10,Fitness/Sports/Outdoors
+R-01128,250000,25,Fashion/Beauty
+R-01129,120000,18,Technology/Software
+R-01130,250000,5,Lifestyle/Home
+R-01131,300000,20,Fashion/Beauty
+R-01132,75000,10,Lifestyle/Home
+R-01133,5000000,34,Media/Entertainment
+R-01134,80000,20,Food and Beverage
+R-01135,125000,10,Fashion/Beauty
+R-01136,400000,7,Fitness/Sports/Outdoors
+R-01137,30000,5,Fitness/Sports/Outdoors
+R-01138,285000,25,Food and Beverage
+R-01139,100000,20,Food and Beverage
+R-01140,250000,10,Health/Wellness
+R-01141,100000,20,Lifestyle/Home
+R-01142,100000,15,Automotive
+R-01143,500000,5,Food and Beverage
+R-01144,85000,10,Children/Education
+R-01145,100000,10,Food and Beverage
+R-01146,200000,5,Technology/Software
+R-01147,200000,30,Children/Education
+R-01148,300000,10,Fitness/Sports/Outdoors
+R-01149,35000,10,Fashion/Beauty
+R-01150,150000,10,Lifestyle/Home
+R-01151,50000,5,Travel
+R-01152,150000,10,Pet Products
+R-01153,750000,10,Lifestyle/Home
+R-01154,100000,5,Food and Beverage
+R-01155,125000,20,Food and Beverage
+R-01156,200000,20,Lifestyle/Home
+R-01157,100000,10,Business Services
+R-01158,75000,10,Children/Education
+R-01159,200000,15,Fitness/Sports/Outdoors
+R-01160,50000,5,Technology/Software
+R-01161,125000,25,Lifestyle/Home
+R-01162,250000,10,Lifestyle/Home
+R-01163,250000,2.5,Children/Education
+R-01164,150000,25,Food and Beverage
+R-01165,250000,10,Fashion/Beauty
+R-01166,100000,20,Children/Education
+R-01167,150000,10,Lifestyle/Home
+R-01168,90000,20,Green/CleanTech
+R-01169,300000,8,Lifestyle/Home
+R-01170,50000,10,Food and Beverage
+R-01171,1000000,10,Food and Beverage
+R-01172,500000,4,Electronics
+R-01173,100000,10,Lifestyle/Home
+R-01174,50000,20,Health/Wellness
+R-01175,200000,10,Health/Wellness
+R-01176,100000,20,Business Services
+R-01177,400000,10,Fashion/Beauty
+R-01178,500000,20,Fitness/Sports/Outdoors
+R-01179,500000,7,Food and Beverage
+R-01180,55000,25,Fashion/Beauty
+R-01181,150000,10,Green/CleanTech
+R-01182,150000,17.5,Business Services
+R-01183,200000,7.5,Food and Beverage
+R-01184,100000,12.5,Fashion/Beauty
+R-01185,100000,20,Pet Products
+R-01186,250000,5,Business Services
+R-01187,150000,5,Lifestyle/Home
+R-01188,100000,20,Fashion/Beauty
+R-01189,500000,10,Media/Entertainment
+R-01190,130000,40,Pet Products
+R-01191,60000,10,Children/Education
+R-01192,150000,15,Lifestyle/Home
+R-01193,300000,10,Fitness/Sports/Outdoors
+R-01194,90000,5,Food and Beverage
+R-01195,150000,10,Lifestyle/Home
+R-01196,100000,20,Technology/Software
+R-01197,150000,10,Lifestyle/Home
+R-01198,100000,10,Lifestyle/Home
+R-01199,150000,10,Health/Wellness
+R-01200,90000,5,Technology/Software
+R-01201,300000,3,Lifestyle/Home
+R-01202,500000,2.5,Health/Wellness
+R-01203,300000,12,Food and Beverage
+R-01204,90000,51,Children/Education
+R-01205,300000,10,Food and Beverage
+R-01206,500000,5,Food and Beverage
+R-01207,250000,17,Food and Beverage
+R-01208,350000,5,Lifestyle/Home
+R-01209,100000,30,Health/Wellness
+R-01210,700000,7,Fashion/Beauty
+R-01211,40000,20,Food and Beverage
+R-01212,75000,25,Fashion/Beauty
+R-01213,100000,10,Children/Education
+R-01214,300000,10,Lifestyle/Home
+R-01215,500000,5,Fashion/Beauty
+R-01216,600000,8,Children/Education
+R-01217,100000,20,Health/Wellness
+R-01218,100000,5,Technology/Software
+R-01219,600000,12,Food and Beverage
+R-01220,14000,15,Food and Beverage
+R-01221,150000,30,Food and Beverage
+R-01222,80000,33,Lifestyle/Home
+R-01223,75000,10,Lifestyle/Home
+R-01224,80000,15,Children/Education
+R-01225,75000,20,Food and Beverage
+R-01226,30000,20,Fashion/Beauty
+R-01227,700000,5,Technology/Software
+R-01228,200000,5,Lifestyle/Home
+R-01229,50000,25,Food and Beverage
+R-01230,80000,20,Lifestyle/Home
+R-01231,50000,5,Food and Beverage
+R-01232,88000,22,Business Services
+R-01233,150000,30,Technology/Software
+R-01234,250000,8,Lifestyle/Home
+R-01235,100000,10,Food and Beverage
+R-01236,1000000,5,Lifestyle/Home
+R-01237,125000,5,Children/Education
+R-01238,100000,20,Fashion/Beauty
+R-01239,50000,10,Lifestyle/Home
+R-01240,150000,10,Lifestyle/Home
+R-01241,50000,25,Food and Beverage
+R-01242,500000,10,Lifestyle/Home
+R-01243,200000,15,Fashion/Beauty
+R-01244,250000,5,Fashion/Beauty
+R-01245,75000,10,Food and Beverage
+R-01246,85000,40,Fitness/Sports/Outdoors
+R-01247,75000,20,Lifestyle/Home
+R-01248,1000000,5,Health/Wellness
+R-01249,60000,10,Health/Wellness
+R-01250,250000,15,Lifestyle/Home
+R-01251,150000,5,Technology/Software
+R-01252,2000000,5,Business Services
+R-01253,100000,5,Food and Beverage
+R-01254,150000,10,Lifestyle/Home
+R-01255,150000,15,Children/Education
+R-01256,2000000,12.5,Food and Beverage
+R-01257,75000,7.5,Children/Education
+R-01258,225000,25,Food and Beverage
+R-01259,350000,5,Uncertain/Other
+R-01260,125000,5,Food and Beverage
+R-01261,1000000,5,Liquor/Alcohol
+R-01262,50000,15,Health/Wellness
+R-01263,200000,10,Lifestyle/Home
+R-01264,500000,10,Lifestyle/Home
+R-01265,75000,30,Food and Beverage
+R-01266,50000,10,Children/Education
+R-01267,200000,15,Fashion/Beauty
+R-01268,400000,10,Technology/Software
+R-01269,100000,15,Lifestyle/Home
+R-01270,50000,20,Fashion/Beauty
+R-01271,200000,7,Business Services
+R-01272,2000000,8,Food and Beverage
+R-01273,300000,15,Lifestyle/Home
+R-01274,200000,10,Food and Beverage
+R-01275,75000,15,Health/Wellness
+R-01276,500000,20,Food and Beverage
+R-01277,150000,20,Pet Products
+R-01278,200000,10,Food and Beverage
+R-01279,200000,15,Business Services
+R-01280,200000,15,Lifestyle/Home
+R-01281,540000,20,Fashion/Beauty
+R-01282,400000,10,Fashion/Beauty
+R-01283,500000,2.5,Fitness/Sports/Outdoors
+R-01284,100000,25,Food and Beverage
+R-01285,100000,20,Children/Education
+R-01286,400000,5,Lifestyle/Home
+R-01287,300000,15,Fitness/Sports/Outdoors
+R-01288,150000,5,Fitness/Sports/Outdoors
+R-01289,80000,20,Fitness/Sports/Outdoors
+R-01290,400000,10,Food and Beverage
+R-01291,300000,10,Fitness/Sports/Outdoors
+R-01292,75000,15,Technology/Software
+R-01293,100000,15,Pet Products
+R-01294,100000,33.3,Children/Education
+R-01295,200000,10,Food and Beverage
+R-01296,250000,10,Pet Products
+R-01297,50000,15,Health/Wellness
+R-01298,300000,10,Fitness/Sports/Outdoors
+R-01299,100000,10,Food and Beverage
+R-01300,125000,20,Lifestyle/Home
+R-01301,150000,10,Business Services
+R-01302,300000,10,Lifestyle/Home
+R-01303,80000,10,Fitness/Sports/Outdoors
+R-01304,500000,2.5,Fashion/Beauty
+R-01305,150000,20,Lifestyle/Home
+R-01306,300000,15,Food and Beverage
+R-01307,120000,15,Fitness/Sports/Outdoors
+R-01308,400000,10,Food and Beverage
+R-01309,125000,10,Children/Education
+R-01310,100000,20,Green/CleanTech
+R-01311,50000,15,Children/Education
+R-01312,125000,7,Lifestyle/Home
+R-01313,125000,20,Fashion/Beauty
+R-01314,250000,33,Fashion/Beauty
+R-01315,500000,20,Food and Beverage
+R-01316,100000,10,Lifestyle/Home
+R-01317,750000,5,Food and Beverage
+R-01318,115000,15,Lifestyle/Home
+R-01319,200000,10,Fashion/Beauty
+R-01320,75000,15,Pet Products
+R-01321,100000,10,Travel
+R-01322,250000,10,Food and Beverage
+R-01323,90000,15,Children/Education
+R-01324,250000,6.3,Business Services
+R-01325,75000,10,Lifestyle/Home
+R-01326,500000,5,Food and Beverage
+R-01327,150000,8,Lifestyle/Home
+R-01328,150000,10,Food and Beverage
+R-01329,250000,15,Children/Education
+R-01330,200000,20,Lifestyle/Home
+R-01331,500000,6,Lifestyle/Home
+R-01332,500000,20,Fitness/Sports/Outdoors
+R-01333,600000,4,Food and Beverage
+R-01334,150000,10,Fashion/Beauty
+R-01335,125000,10,Food and Beverage
+R-01336,200000,20,Pet Products
+R-01337,200000,10,Automotive
+R-01338,500000,40,Fitness/Sports/Outdoors
+R-01339,400000,10,Lifestyle/Home
+R-01340,75000,20,Fashion/Beauty
+R-01341,125000,15,Fashion/Beauty
+R-01342,175000,10,Fashion/Beauty
+R-01343,50000,10,Food and Beverage
+R-01344,100000,20,Fashion/Beauty
+R-01345,45000,15,Fashion/Beauty
+R-01346,350000,5,Technology/Software
+R-01347,500000,10,Fashion/Beauty
+R-01348,100000,20,Fashion/Beauty
+R-01349,1000000,1,Uncertain/Other
+R-01350,250000,10,Lifestyle/Home
+R-01351,1000000,10,Food and Beverage
+R-01352,350000,15,Business Services
+R-01353,5000000,50,Travel
+R-01354,200000,20,Lifestyle/Home
+R-01355,150000,20,Food and Beverage
+R-01356,60000,20,Food and Beverage
+R-01357,200000,15,Travel
+R-01358,175000,25,Food and Beverage
+R-01359,500000,20,Fashion/Beauty
+R-01360,350000,5,Automotive
+R-01361,200000,10,Children/Education
