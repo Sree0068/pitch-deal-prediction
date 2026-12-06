@@ -1,0 +1,25 @@
+check,expected,observed,passed,note
+required_columns_present,none missing,[],True,columns needed for scoring
+frame_rows,270,270,True,final_test_scoring_repeat.csv
+frame_unique_pitch_ids,270,270,True,
+probabilities_in_range,0 <= p <= 1,True,True,
+outcome_missing,0,0,True,one outcome per pitch
+outcome_binary,0 and 1,"[0, 1]",True,
+episode_missing,0,0,True,"bootstrap cluster identifier, checked here for Step 4"
+episode_cluster_count,68,68,True,Season Number + Episode Number; resampling deferred to Step 4
+season_values,"[13, 14, 15]","[13, 14, 15]",True,
+panel_mean_matches_saved_p_deal,< 1e-4,3.333e-05,True,saved p_deal is rounded to 4 dp
+panel_class_follows_ge_0.50,0,0,True,recomputed panel vs saved predicted_deal
+neutral_class_follows_ge_0.50,0,0,True,recomputed neutral vs saved neutral_deal
+logistic_saved_class_matches_probability,0,0,True,consistency only; scoring uses saved predicted_logistic
+majority_saved_class_all_1,[1],[1],True,consistency only; scoring uses saved class
+source_probability_match_p_growth,< 1e-12,0.000e+00,True,saved source file vs scoring frame
+source_probability_match_p_value,< 1e-12,0.000e+00,True,saved source file vs scoring frame
+source_probability_match_p_commercial_fit,< 1e-12,0.000e+00,True,saved source file vs scoring frame
+source_probability_match_p_neutral,< 1e-12,0.000e+00,True,saved source file vs scoring frame
+source_probability_match_p_deal,< 1e-12,0.000e+00,True,saved source file vs scoring frame
+source_probability_match_p_logistic,< 1e-12,0.000e+00,True,saved source file vs scoring frame
+source_probability_match_p_majority,< 1e-12,0.000e+00,True,saved source file vs scoring frame
+actual_deal_rate_in_range,0 < rate < 1,0.685185185185,True,test outcome rate
+brier_crosscheck_row_loop_max_abs_diff,< 1e-12,0.000e+00,True,independent row-wise calculation vs primary
+brier_crosscheck_source_max_abs_diff,< 1e-4,1.169e-06,True,source-file recompute; panel uses saved p_deal rounded to 4 dp

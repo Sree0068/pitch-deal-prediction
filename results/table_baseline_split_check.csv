@@ -1,0 +1,21 @@
+check,expected,observed,passed,detail
+prediction_input_rows,1485,1485,True,5-column input file
+eligible_s1_15_rows,1361,1361,True,"seasons 1-15, valid inputs"
+train_rows,895,895,True,seasons 1-10
+validation_rows,196,196,True,seasons 11-12
+test_rows,270,270,True,seasons 13-15
+map_rows,1361,1361,True,frozen map_s1_15.csv
+map_unique_pitch_ids,1361,1361,True,duplicate pitch_id rows: 0
+map_pitch_ids_all_in_input,1361,1361,True,missing: 0
+input_pitch_ids_all_in_map,1361,1361,True,extra: 0
+map_season_values_match_input,1361,1361,True,mismatches: 0
+test_season_min,13,13,True,seasons 13-15
+test_season_max,15,15,True,seasons 13-15
+train_pitch_ids_match_map,895,895,True,missing_from_map=0; extra_in_map=0
+validation_pitch_ids_match_map,196,196,True,missing_from_map=0; extra_in_map=0
+test_pitch_ids_match_map,270,270,True,missing_from_map=0; extra_in_map=0
+working_copy_pitch_id_set_matches_input,1485,1485,True,merge_both=1485; raw_only=0; work_only=0
+working_copy_season_values_match_input,1485,1485,True,mismatches: 0
+working_copy_ask_values_match_input,1485,1485,True,mismatches: 0
+working_copy_equity_values_match_input,1485,1485,True,mismatches: 0
+working_copy_industry_values_match_input,1485,1485,True,mismatches: 0

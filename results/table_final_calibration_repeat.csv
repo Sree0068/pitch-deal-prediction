@@ -1,0 +1,41 @@
+method,bin_low,bin_high,n,mean_predicted,observed_deal_rate
+AI panel,0.0,0.1,2,0.071666666667,0.000000000000
+AI panel,0.1,0.2,9,0.164074074074,0.444444444444
+AI panel,0.2,0.3,32,0.259791666667,0.750000000000
+AI panel,0.3,0.4,54,0.353333333333,0.611111111111
+AI panel,0.4,0.5,58,0.463505747126,0.689655172414
+AI panel,0.5,0.6,87,0.545172413793,0.747126436782
+AI panel,0.6,0.7,27,0.622839506173,0.666666666667
+AI panel,0.7,0.8,1,0.706666666667,1.000000000000
+AI panel,0.8,0.9,0,,
+AI panel,0.9,1.0,0,,
+Neutral AI judge,0.0,0.1,0,,
+Neutral AI judge,0.1,0.2,6,0.150000000000,0.333333333333
+Neutral AI judge,0.2,0.3,7,0.245714285714,0.428571428571
+Neutral AI judge,0.3,0.4,43,0.346279069767,0.767441860465
+Neutral AI judge,0.4,0.5,76,0.444078947368,0.631578947368
+Neutral AI judge,0.5,0.6,118,0.527796610169,0.720338983051
+Neutral AI judge,0.6,0.7,18,0.608888888889,0.666666666667
+Neutral AI judge,0.7,0.8,2,0.710000000000,1.000000000000
+Neutral AI judge,0.8,0.9,0,,
+Neutral AI judge,0.9,1.0,0,,
+Logistic regression,0.0,0.1,0,,
+Logistic regression,0.1,0.2,0,,
+Logistic regression,0.2,0.3,1,0.229263863184,0.000000000000
+Logistic regression,0.3,0.4,5,0.356996657829,0.600000000000
+Logistic regression,0.4,0.5,15,0.461227855347,0.466666666667
+Logistic regression,0.5,0.6,87,0.566783542711,0.666666666667
+Logistic regression,0.6,0.7,156,0.635762445495,0.717948717949
+Logistic regression,0.7,0.8,6,0.727333125700,0.833333333333
+Logistic regression,0.8,0.9,0,,
+Logistic regression,0.9,1.0,0,,
+Majority baseline,0.0,0.1,0,,
+Majority baseline,0.1,0.2,0,,
+Majority baseline,0.2,0.3,0,,
+Majority baseline,0.3,0.4,0,,
+Majority baseline,0.4,0.5,0,,
+Majority baseline,0.5,0.6,270,0.564245810056,0.685185185185
+Majority baseline,0.6,0.7,0,,
+Majority baseline,0.7,0.8,0,,
+Majority baseline,0.8,0.9,0,,
+Majority baseline,0.9,1.0,0,,

@@ -1,0 +1,9 @@
+metric,value,note
+n_training,895,"seasons 1-10, eligible pitch_ids"
+deals,505,got_deal = 1
+no_deals,390,got_deal = 0
+deal_rate,0.564245810056,deals / n_training
+majority_class,1,most frequent training outcome
+majority_probability,0.564245810056,constant probability for every test pitch
+logistic_threshold,0.50,predicted deal when p >= 0.50
+majority_threshold,not applied,majority class used directly

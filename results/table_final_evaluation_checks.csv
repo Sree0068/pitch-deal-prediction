@@ -1,0 +1,63 @@
+check,expected,observed,passed,note
+freeze_status,frozen-before-predictions,frozen-before-predictions,True,
+freeze_model,gemini-3.5-flash-lite,gemini-3.5-flash-lite,True,
+freeze_threshold,0.5,0.5,True,
+baseline_freeze_status,frozen-before-test-scoring,frozen-before-test-scoring,True,
+baseline_freeze_threshold,0.5,0.5,True,
+baseline_freeze_test_ids_count,270,270,True,
+freeze_hash_prompts.json,d68b806ed5436ee644eee54df92f9e30e2995420babf3549a0f7063fa9e3d990,d68b806ed5436ee644eee54df92f9e30e2995420babf3549a0f7063fa9e3d990,True,C:\Users\Sree\my-analysis\data\derived\frozen\prompts.json
+freeze_hash_settings.json,fee148543076781e3a557623b0949484fdc52a8a1f89fd1c8b4bfe09611b9f86,fee148543076781e3a557623b0949484fdc52a8a1f89fd1c8b4bfe09611b9f86,True,C:\Users\Sree\my-analysis\data\derived\frozen\settings.json
+freeze_hash_source_csv,6671c0768dd473a7a54d9bddae13e3d4dc4e44bd090e18d6dfdbce5e2afc9036,6671c0768dd473a7a54d9bddae13e3d4dc4e44bd090e18d6dfdbce5e2afc9036,True,C:\Users\Sree\my-analysis\data\raw\Shark_Tank_prediction_inputs_with_season.csv
+freeze_hash_export_csv,64e5e1c514ddd5700c0c94a5eca69e8dcb3615ba05cf402a54a966d9e63ed20a,64e5e1c514ddd5700c0c94a5eca69e8dcb3615ba05cf402a54a966d9e63ed20a,True,C:\Users\Sree\my-analysis\data\derived\export_s1_15_for_judges.csv
+freeze_hash_map_csv,e13916042a896454992098a9d68721da1fc8a114b5de23b27f89faf46904d60b,e13916042a896454992098a9d68721da1fc8a114b5de23b27f89faf46904d60b,True,C:\Users\Sree\my-analysis\data\derived\map_s1_15.csv
+baseline_source_hash_prediction_input,6671c0768dd473a7a54d9bddae13e3d4dc4e44bd090e18d6dfdbce5e2afc9036,6671c0768dd473a7a54d9bddae13e3d4dc4e44bd090e18d6dfdbce5e2afc9036,True,C:\Users\Sree\my-analysis\data\raw\Shark_Tank_prediction_inputs_with_season.csv
+baseline_source_hash_frozen_split_map,e13916042a896454992098a9d68721da1fc8a114b5de23b27f89faf46904d60b,e13916042a896454992098a9d68721da1fc8a114b5de23b27f89faf46904d60b,True,C:\Users\Sree\my-analysis\data\derived\map_s1_15.csv
+baseline_source_hash_training_outcomes,4773e4eb0e38285d09c2a46607b8f1b9111af21d4f9338f4baef75e60ae2f150,4773e4eb0e38285d09c2a46607b8f1b9111af21d4f9338f4baef75e60ae2f150,True,C:\Users\Sree\my-analysis\data\derived\training_outcomes.csv
+baseline_source_hash_outcome_working_copy,1c9c65a8a70ea49a3b6b5621c35d012344120dcb0326898b29a707aa2391a2a3,1c9c65a8a70ea49a3b6b5621c35d012344120dcb0326898b29a707aa2391a2a3,True,C:\Users\Sree\Desktop\AI Assignment\Shark_Tank_US_dataset_with_pitch_id.csv
+baseline_output_hash_logistic,c213bae7e9f497249641da003e9a0749109f142404820e9bf271a5852595629c,c213bae7e9f497249641da003e9a0749109f142404820e9bf271a5852595629c,True,C:\Users\Sree\my-analysis\data\derived\baseline_logistic_test.csv
+baseline_output_rows_logistic,270,270,True,C:\Users\Sree\my-analysis\data\derived\baseline_logistic_test.csv
+baseline_output_hash_majority,d0d7b8dc047b6e65c56dcc83f2cf9ff01a01129c3bc4d599cc3e3dda50b3fec3,d0d7b8dc047b6e65c56dcc83f2cf9ff01a01129c3bc4d599cc3e3dda50b3fec3,True,C:\Users\Sree\my-analysis\data\derived\baseline_majority_test.csv
+baseline_output_rows_majority,270,270,True,C:\Users\Sree\my-analysis\data\derived\baseline_majority_test.csv
+map_rows,1361,1361,True,
+test_id_count,270,270,True,
+test_ids_sha256,77ef9ffef45012a131a09ba11b7386c5b79a6efc79fb38d6689f395049df0739,77ef9ffef45012a131a09ba11b7386c5b79a6efc79fb38d6689f395049df0739,True,sorted test pitch_id list
+map_hash_matches_prompt_freeze,e13916042a896454992098a9d68721da1fc8a114b5de23b27f89faf46904d60b,e13916042a896454992098a9d68721da1fc8a114b5de23b27f89faf46904d60b,True,
+predictions_total_rows,1361,1361,True,
+predictions_test_rows,270,270,True,
+predictions_test_unique_ids,270,270,True,
+predictions_test_ids_match_frozen,270,270,True,"0 missing, 0 extra"
+predictions_split_matches_map,0,0,True,test rows
+logistic_rows,270,270,True,
+logistic_unique_ids,270,270,True,
+logistic_ids_match_frozen,270,270,True,"0 missing, 0 extra"
+majority_rows,270,270,True,
+majority_unique_ids,270,270,True,
+majority_ids_match_frozen,270,270,True,"0 missing, 0 extra"
+all_prediction_sources_cover_same_ids,270,270,True,predictions vs logistic vs majority
+saved_probabilities_in_range,0 <= p <= 1,True,True,predictions.csv test rows
+panel_mean_matches_saved_p_deal,max_abs_diff < 1e-4,3.333e-05,True,saved p_deal is rounded to 4 dp
+panel_class_follows_0.50,0,0,True,recomputed panel vs saved predicted_deal
+neutral_class_follows_0.50,0,0,True,saved p_neutral vs saved neutral_deal
+logistic_saved_class_follows_0.50,0,0,True,saved class and saved probability
+majority_probability_constant,1,1,True,saved p_majority
+majority_class_all_1,[1],[1],True,training-set majority class
+joined_prediction_rows,270,270,True,
+joined_prediction_unique_ids,270,270,True,
+model_column_uniform,gemini-3.5-flash-lite,['gemini-3.5-flash-lite'],True,
+outcome_test_rows,270,270,True,
+outcome_test_unique_ids,270,270,True,
+outcome_test_ids_match_frozen,270,270,True,"0 missing, 0 extra"
+outcome_missing_values,0,0,True,Got Deal on test rows
+outcome_binary_values,0 and 1,"[0.0, 1.0]",True,Got Deal on test rows
+outcome_episode_missing,0,0,True,season and episode identify the bootstrap cluster
+outcome_season_matches_map,0,0,True,test rows
+episode_cluster_count,observed,68,True,Season Number + Episode Number
+final_scoring_rows,270,270,True,
+final_scoring_unique_ids,270,270,True,
+final_scoring_outcome_not_missing,0,0,True,one valid binary outcome per test pitch
+actual_deal_rate_in_range,0 < rate < 1,0.685185185185,True,test outcome rate
+bootstrap_ci_ordered,ci_low <= ci_high,see table,True,panel-minus-comparator Brier difference
+bootstrap_observed_diff_matches_table,0,3.819652927283812e-13,True,observed difference
+brier_crosscheck_row_loop_max_abs_diff,< 1e-12,0.000e+00,True,independent row-wise calculation vs primary
+brier_crosscheck_source_max_abs_diff,< 1e-4,1.169e-06,True,source-file recompute; panel uses saved p_deal rounded to 4 dp
+all_metrics_defined_except_flagged,see method table,none; none; none; none,True,undefined metrics are written explicitly

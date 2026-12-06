@@ -1,0 +1,4 @@
+split,n,panel_mean_p,panel_deal_rate,neutral_mean_p,neutral_deal_rate,agreement_rate
+train,895,0.4968,0.6123,0.4997,0.6726,0.9106
+validation,196,0.4571,0.4745,0.4679,0.5510,0.8827
+test,270,0.4476,0.4259,0.4664,0.5111,0.8778

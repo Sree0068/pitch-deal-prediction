@@ -1,0 +1,4 @@
+comparator,observed_brier_panel,observed_brier_comparator,observed_difference_panel_minus_comparator,ci_low_95,ci_high_95,includes_zero,interpretation,bootstrap_mean_difference,bootstrap_sd_difference,n_resamples,seed,n_episodes,n_pitches
+Logistic regression,0.278954773663,0.217258249920,0.061696523742,0.042603478630,0.080661570422,False,favors comparator,0.061857151754,0.009618969278,2000,20261202,68,270
+Neutral AI judge,0.278954773663,0.267475555556,0.011479218107,0.004818087870,0.018479536878,False,favors comparator,0.011451859255,0.003509297703,2000,20261202,68,270
+Majority baseline,0.278954773663,0.230332779645,0.048621994018,0.031326503717,0.066224165869,False,favors comparator,0.048805389327,0.008918298270,2000,20261202,68,270

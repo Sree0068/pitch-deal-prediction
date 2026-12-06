@@ -1,0 +1,32 @@
+check,expected,observed,passed,detail
+map_test_rows,270,270,True,map_s1_15.csv split=test
+map_test_unique_pitch_ids,270,270,True,
+map_test_duplicate_rows,0,0,True,
+predictions_test_rows,270,270,True,
+predictions_test_unique_pitch_ids,270,270,True,
+predictions_test_duplicate_rows,0,0,True,
+predictions_test_missing_frozen_ids,0,0,True,
+predictions_test_extra_ids,0,0,True,
+logistic_rows,270,270,True,
+logistic_missing_frozen_ids,0,0,True,
+logistic_duplicate_rows,0,0,True,
+majority_rows,270,270,True,
+majority_missing_frozen_ids,0,0,True,
+majority_duplicate_rows,0,0,True,
+outcome_source_rows,1485,1485,True,54-column working copy
+outcome_source_unique_pitch_ids,1485,1485,True,
+outcome_source_duplicate_rows,0,0,True,
+outcome_test_matched_ids,270,270,True,
+outcome_test_missing_ids,0,0,True,
+outcome_test_duplicate_rows,0,0,True,
+join_rows,270,270,True,
+join_unique_pitch_ids,270,270,True,
+join_row_multiplication,0,0,True,
+join_all_matched,270,270,True,indicator _merge == both for every row
+got_deal_missing,0,0,True,one outcome per pitch
+got_deal_binary,only 0 and 1,"[0.0, 1.0]",True,"values must be a subset of {0, 1}"
+season_mismatches_vs_frozen_split,0,0,True,source Season Number compared per pitch with map_s1_15.csv season
+matched_seasons,"[13, 14, 15]","[13, 14, 15]",True,
+missing_episode_numbers,0,0,True,
+distinct_test_episodes,68,68,True,"episodes per season: {13: 24, 14: 22, 15: 22}"
+old_scoring_frame_unchanged,56d51948273eca2aa7144d34055b5d930ea73b06ecc553846d97bc164935a6f0,56d51948273eca2aa7144d34055b5d930ea73b06ecc553846d97bc164935a6f0,True,data/derived/final_test_scoring.csv hash before vs after

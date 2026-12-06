@@ -1,0 +1,17 @@
+method,actual_class,predicted_class,count
+AI panel,0,0,54
+AI panel,0,1,31
+AI panel,1,0,101
+AI panel,1,1,84
+Neutral AI judge,0,0,46
+Neutral AI judge,0,1,39
+Neutral AI judge,1,0,86
+Neutral AI judge,1,1,99
+Logistic regression,0,0,11
+Logistic regression,0,1,74
+Logistic regression,1,0,10
+Logistic regression,1,1,175
+Majority baseline,0,0,0
+Majority baseline,0,1,85
+Majority baseline,1,0,0
+Majority baseline,1,1,185

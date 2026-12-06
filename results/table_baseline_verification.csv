@@ -1,0 +1,24 @@
+check,expected,observed,passed,note
+logistic_rows,270,270,True,one row per test pitch
+majority_rows,270,270,True,one row per test pitch
+logistic_unique_pitch_ids,270,270,True,
+majority_unique_pitch_ids,270,270,True,
+logistic_ids_match_frozen_test_set,270,270,True,compare with map_s1_15.csv split=test
+majority_ids_match_frozen_test_set,270,270,True,compare with map_s1_15.csv split=test
+outputs_cover_same_ids,270,270,True,logistic vs majority
+test_ids_sha256_matches_freeze,77ef9ffef45012a131a09ba11b7386c5b79a6efc79fb38d6689f395049df0739,77ef9ffef45012a131a09ba11b7386c5b79a6efc79fb38d6689f395049df0739,True,sorted test pitch_id list
+logistic_probabilities_in_range,0 <= p <= 1,0.229263863184 .. 0.771223392406,True,
+logistic_classifications_binary,0 or 1,"[0, 1]",True,
+majority_classifications_binary,0 or 1,[1],True,
+training_deal_rate,0.564245810055866,0.564245810055866,True,recomputed from training_outcomes.csv
+majority_probability_matches_training_deal_rate,0.564245810055866,0.564245810055866 .. 0.564245810055866,True,max_abs_diff=1.110e-16
+majority_class_matches_training_majority,1,[1],True,all test pitches
+logistic_probabilities_recompute_from_freeze,max_abs_diff < 1e-12,5.551e-16,True,independent design matrix from frozen training statistics and coefficients
+logistic_probabilities_match_independent_glm_refit,max_abs_diff < 1e-10,4.600e-13,True,binomial GLM/IRLS refit on training data; compared with saved test probabilities
+logistic_classifications_follow_0.50,p >= 0.50 -> 1,270,True,270 rows
+freeze_output_hash_logistic,c213bae7e9f497249641da003e9a0749109f142404820e9bf271a5852595629c,c213bae7e9f497249641da003e9a0749109f142404820e9bf271a5852595629c,True,C:\Users\Sree\my-analysis\data\derived\baseline_logistic_test.csv
+freeze_output_hash_majority,d0d7b8dc047b6e65c56dcc83f2cf9ff01a01129c3bc4d599cc3e3dda50b3fec3,d0d7b8dc047b6e65c56dcc83f2cf9ff01a01129c3bc4d599cc3e3dda50b3fec3,True,C:\Users\Sree\my-analysis\data\derived\baseline_majority_test.csv
+freeze_source_hash_prediction_input,6671c0768dd473a7a54d9bddae13e3d4dc4e44bd090e18d6dfdbce5e2afc9036,6671c0768dd473a7a54d9bddae13e3d4dc4e44bd090e18d6dfdbce5e2afc9036,True,C:\Users\Sree\my-analysis\data\raw\Shark_Tank_prediction_inputs_with_season.csv
+freeze_source_hash_frozen_split_map,e13916042a896454992098a9d68721da1fc8a114b5de23b27f89faf46904d60b,e13916042a896454992098a9d68721da1fc8a114b5de23b27f89faf46904d60b,True,C:\Users\Sree\my-analysis\data\derived\map_s1_15.csv
+freeze_source_hash_training_outcomes,4773e4eb0e38285d09c2a46607b8f1b9111af21d4f9338f4baef75e60ae2f150,4773e4eb0e38285d09c2a46607b8f1b9111af21d4f9338f4baef75e60ae2f150,True,C:\Users\Sree\my-analysis\data\derived\training_outcomes.csv
+freeze_source_hash_outcome_working_copy,1c9c65a8a70ea49a3b6b5621c35d012344120dcb0326898b29a707aa2391a2a3,1c9c65a8a70ea49a3b6b5621c35d012344120dcb0326898b29a707aa2391a2a3,True,C:\Users\Sree\Desktop\AI Assignment\Shark_Tank_US_dataset_with_pitch_id.csv

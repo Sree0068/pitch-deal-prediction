@@ -1,0 +1,16 @@
+check,expected,observed,passed,note
+original_rows,1485,1485,True,
+original_columns,53,53,True,
+working_rows,1485,1485,True,
+working_columns,54,54,True,
+prediction_input_rows,1485,1485,True,
+prediction_input_columns,5,5,True,
+original_has_got_deal,True,True,True,
+working_has_got_deal,True,True,True,
+prediction_input_has_got_deal,False,False,True,
+working_is_original_plus_pitch_id_at_front,True,True,True,"working columns = pitch_id + the 53 original columns, in order"
+all_53_common_columns_row_for_row_equal,True,True,True,"exact DataFrame equality, including dtype and row order"
+got_deal_row_order_equal,True,True,True,Series.equals; handles matching NaN values correctly
+total_deal_amount_row_order_equal,True,True,True,Series.equals; handles matching NaN values correctly
+pitch_id_is_sequential_in_row_order,True,True,True,P00001 ... P01485
+pitch_id_unique,1485,1485,True,

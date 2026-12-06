@@ -1,0 +1,12 @@
+item,value,fitted_on,note
+ask_mean,280309.497206703934,training only,mean of Original Ask Amount
+ask_sd,400446.886216827494,training only,population SD (ddof=0)
+equity_mean,15.186033519553,training only,mean of Original Offered Equity
+equity_sd,9.148210767395,training only,population SD (ddof=0)
+numeric_transform,z-score,training only,(x - training mean) / training SD
+industry_encoding,"one-hot, drop reference",training only,dummy for each non-reference category
+industry_reference,Automotive,training only,alphabetically first training category
+industry_categories,16,training only,Automotive; Business Services; Children/Education; Electronics; Fashion/Beauty; Fitness/Sports/Outdoors; Food and Beverage; Green/CleanTech; Health/Wellness; Lifestyle/Home; Liquor/Alcohol; Media/Entertainment; Pet Products; Technology/Software; Travel; Uncertain/Other
+unseen_industry_rule,all dummies 0 (reference),predefined,applies to unseen validation/test categories
+unseen_validation_count,0,validation,none
+unseen_test_count,0,test,none

@@ -1,0 +1,16 @@
+setting,value,note
+software,statsmodels 0.15.0,Python logistic regression
+model,Logit,unpenalized maximum likelihood
+penalty,none,standard logistic regression
+intercept,yes,constant added
+method,newton,statsmodels optimizer
+maxiter,200,explicit
+tol,1e-8,explicit
+converged,True,from mle_retvals
+iterations,5,from mle_retvals
+nobs,895,training rows
+df_model,17,parameters excluding intercept
+df_resid,877,residual degrees of freedom
+log_likelihood,-599.404091218991,training log-likelihood
+tuning,none,validation split not used; single specified model
+threshold,0.50,logistic classification rule

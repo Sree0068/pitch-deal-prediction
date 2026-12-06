@@ -1,0 +1,10 @@
+comparator,quantity,repeat_value,original_3dec_value,saved_decimals,match
+Logistic regression,observed_difference,0.061696523742,0.061696523742,12,True
+Logistic regression,ci_low_95,0.042603478630,0.042603478630,12,True
+Logistic regression,ci_high_95,0.080661570422,0.080661570422,12,True
+Neutral AI judge,observed_difference,0.011479218107,0.011479218107,12,True
+Neutral AI judge,ci_low_95,0.004818087870,0.004818087870,12,True
+Neutral AI judge,ci_high_95,0.018479536878,0.018479536878,12,True
+Majority baseline,observed_difference,0.048621994018,0.048621994018,12,True
+Majority baseline,ci_low_95,0.031326503717,0.031326503717,12,True
+Majority baseline,ci_high_95,0.066224165869,0.066224165869,12,True

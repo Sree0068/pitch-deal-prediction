@@ -1,0 +1,8 @@
+step,change_in_rows,reason
+source rows,1485,file as supplied
+season 1-15 only,-124,seasons 16-17 are outside the study
+eligible inputs,0,blank/non-numeric/non-positive input
+eligible rows,1361,"seasons 1-15, valid inputs"
+train rows,895,"split by season, plan.md"
+validation rows,196,"split by season, plan.md"
+test rows,270,"split by season, plan.md"

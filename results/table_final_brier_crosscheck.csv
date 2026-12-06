@@ -1,0 +1,5 @@
+method,primary_brier,row_loop_brier,source_recompute_brier,max_abs_difference,note
+AI panel,0.278954773663,0.278954773663,0.278953604852,1.169e-06,source recompute uses saved p_deal (4 dp); primary uses mean of saved component probabilities
+Neutral AI judge,0.267475555556,0.267475555556,0.267475555556,1.110e-16,source recompute uses saved p_neutral
+Logistic regression,0.217258249920,0.217258249920,0.217258249920,1.943e-16,source recompute uses saved p_logistic
+Majority baseline,0.230332779645,0.230332779645,0.230332779645,2.776e-16,source recompute uses saved p_majority

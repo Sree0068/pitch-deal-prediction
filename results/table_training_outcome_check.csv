@@ -1,0 +1,10 @@
+check,expected,observed,passed,detail
+training_rows,895,895,True,seasons 1-10
+got_deal_0,not fixed,390,True,observed training count
+got_deal_1,not fixed,505,True,observed training count
+got_deal_missing,0,0,True,training only
+got_deal_values,0 and 1,"0,1",True,observed training values
+deal_amount_present_when_got_deal_1,505,505,True,training consistency check
+deal_amount_present_when_got_deal_0,0,0,True,training consistency check
+outcome_source_sha256,n/a,1c9c65a8a70ea49a3b6b5621c35d012344120dcb0326898b29a707aa2391a2a3,True,C:\Users\Sree\Desktop\AI Assignment\Shark_Tank_US_dataset_with_pitch_id.csv
+outcome_extraction_scope,training pitch_ids only,training pitch_ids only,True,"script stores Got Deal only for training rows; no test outcome is selected, joined, summarised or scored"

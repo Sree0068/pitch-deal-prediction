@@ -1,0 +1,16 @@
+metric,value,note
+n_test_pitches,270,"frozen test split, seasons 13-15"
+deals,185,Got Deal = 1
+no_deals,85,Got Deal = 0
+actual_deal_rate,0.685185185185,deals / n_test_pitches
+n_episodes,68,Season Number + Episode Number
+season_13_pitches,96,season 13
+season_14_pitches,87,season 14
+season_15_pitches,87,season 15
+positive_class,deal (1),"precision, recall and balanced accuracy"
+scoring_frame_sha256,a84d7f50b5f8eabb989bf93b37030037fca890042c5830441d3a66f9360dc5c6,C:\Users\Sree\my-analysis\data\derived\final_test_scoring_repeat.csv
+predictions_csv_sha256,ac9a1fe651b6a4d60d3b75449023b8c28c4f4f972bd5d92ca623f49f5026fa12,C:\Users\Sree\my-analysis\data\derived\predictions.csv
+logistic_test_csv_sha256,c213bae7e9f497249641da003e9a0749109f142404820e9bf271a5852595629c,C:\Users\Sree\my-analysis\data\derived\baseline_logistic_test.csv
+majority_test_csv_sha256,d0d7b8dc047b6e65c56dcc83f2cf9ff01a01129c3bc4d599cc3e3dda50b3fec3,C:\Users\Sree\my-analysis\data\derived\baseline_majority_test.csv
+test_ids_sha256,77ef9ffef45012a131a09ba11b7386c5b79a6efc79fb38d6689f395049df0739,sorted test pitch_id list
+outcome_source_sha256,1c9c65a8a70ea49a3b6b5621c35d012344120dcb0326898b29a707aa2391a2a3,C:\Users\Sree\Desktop\AI Assignment\Shark_Tank_US_dataset_with_pitch_id.csv

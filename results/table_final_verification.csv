@@ -1,0 +1,15 @@
+check,reported,recomputed,abs_difference,passed,note
+scoring_rows,270,270,,True,final_test_scoring.csv
+outcome_source_rows_for_test,270,270,,True,outcome source filtered to frozen test IDs
+scoring_outcome_matches_source,0,0.0,,True,actual_deal in scoring file vs outcome source
+actual_deal_rate,0.685185185185,0.6851851851851852,1.852e-13,True,deals / 270
+brier_ai_panel,0.278954773663,0.27895477366255145,4.485e-13,True,p_panel
+brier_neutral_ai_judge,0.267475555556,0.2674755555555556,4.444e-13,True,p_neutral
+brier_logistic_regression,0.21725824992,0.21725824992016948,1.695e-13,True,p_logistic
+brier_majority_baseline,0.230332779645,0.23033277964459883,4.012e-13,True,p_majority
+bootstrap_ci_low_logistic_regression,0.04260347863,0.042603478629637224,3.628e-13,True,"seed=20261202, resamples=2000, episodes=68"
+bootstrap_ci_high_logistic_regression,0.080661570422,0.08066157042238148,3.815e-13,True,"seed=20261202, resamples=2000, episodes=68"
+bootstrap_ci_low_neutral_ai_judge,0.00481808787,0.004818087870151115,1.511e-13,True,"seed=20261202, resamples=2000, episodes=68"
+bootstrap_ci_high_neutral_ai_judge,0.018479536878,0.018479536878268386,2.684e-13,True,"seed=20261202, resamples=2000, episodes=68"
+bootstrap_ci_low_majority_baseline,0.031326503717,0.03132650371671716,2.828e-13,True,"seed=20261202, resamples=2000, episodes=68"
+bootstrap_ci_high_majority_baseline,0.066224165869,0.06622416586945233,4.523e-13,True,"seed=20261202, resamples=2000, episodes=68"

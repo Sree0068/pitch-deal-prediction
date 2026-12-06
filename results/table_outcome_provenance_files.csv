@@ -1,0 +1,4 @@
+role,path,sha256,rows,columns,file_created,file_modified
+original_53_column_dataset,C:\Users\Sree\Desktop\AI Assignment\Shark Tank US dataset.csv,64236e6258ad8d32c2e4c320c71213ff1a369dd105595131561e748e2719a6c3,1485,53,2026-02-14 10:13:08,2026-11-12 12:10:47
+working_54_column_copy,C:\Users\Sree\Desktop\AI Assignment\Shark_Tank_US_dataset_with_pitch_id.csv,1c9c65a8a70ea49a3b6b5621c35d012344120dcb0326898b29a707aa2391a2a3,1485,54,2026-12-01 11:05:19,2026-12-01 11:05:21
+prediction_input_5_column_file,C:\Users\Sree\my-analysis\data\raw\Shark_Tank_prediction_inputs_with_season.csv,6671c0768dd473a7a54d9bddae13e3d4dc4e44bd090e18d6dfdbce5e2afc9036,1485,5,2026-12-02 21:58:36,2026-12-01 11:25:15

@@ -1,0 +1,3 @@
+baseline,n_rows,n_unique_pitch_ids,ids_match_frozen_test_set,same_ids_as_other_baseline,p_min,p_max,predicted_deal_count,predicted_deal_rate,threshold
+logistic_regression,270,270,True,True,0.229263863184,0.771223392406,249,0.922222222222,0.50
+majority_class,270,270,True,True,0.564245810056,0.564245810056,270,1.000000000000,not applied
