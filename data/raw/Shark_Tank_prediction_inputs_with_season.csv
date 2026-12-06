@@ -1,0 +1,1486 @@
+﻿pitch_id,Season Number,Original Ask Amount,Original Offered Equity,Industry
+P00001,1,50000,15,Health/Wellness
+P00002,1,460000,10,Food and Beverage
+P00003,1,1200000,10,Business Services
+P00004,1,250000,25,Lifestyle/Home
+P00005,1,1000000,15,Technology/Software
+P00006,1,500000,15,Food and Beverage
+P00007,1,250000,10,Children/Education
+P00008,1,500000,10,Automotive
+P00009,1,200000,20,Fashion/Beauty
+P00010,1,100000,20,Lifestyle/Home
+P00011,1,35000,35,Food and Beverage
+P00012,1,250000,20,Children/Education
+P00013,1,100000,10,Children/Education
+P00014,1,155000,10,Children/Education
+P00015,1,500000,5,Media/Entertainment
+P00016,1,150000,30,Technology/Software
+P00017,1,350000,15,Children/Education
+P00018,1,350000,15,Business Services
+P00019,1,150000,25,Fashion/Beauty
+P00020,1,300000,40,Food and Beverage
+P00021,1,80000,20,Health/Wellness
+P00022,1,180000,20,Fitness/Sports/Outdoors
+P00023,1,50000,25,Business Services
+P00024,1,175000,25,Food and Beverage
+P00025,1,50000,30,Health/Wellness
+P00026,1,50000,10,Food and Beverage
+P00027,1,150000,15,Fitness/Sports/Outdoors
+P00028,1,55000,25,Fashion/Beauty
+P00029,1,125000,20,Fashion/Beauty
+P00030,1,150000,25,Food and Beverage
+P00031,1,125000,25,Food and Beverage
+P00032,1,50000,25,Fashion/Beauty
+P00033,1,700000,70,Fitness/Sports/Outdoors
+P00034,1,300000,20,Media/Entertainment
+P00035,1,150000,20,Pet Products
+P00036,1,90000,10,Technology/Software
+P00037,1,50000,25,Fashion/Beauty
+P00038,1,500000,25,Fashion/Beauty
+P00039,1,250000,20,Fashion/Beauty
+P00040,1,50000,10,Food and Beverage
+P00041,1,300000,15,Pet Products
+P00042,1,1500000,10,Electronics
+P00043,1,25000,51,Fitness/Sports/Outdoors
+P00044,1,150000,10,Children/Education
+P00045,1,75000,18,Children/Education
+P00046,1,50000,25,Electronics
+P00047,1,500000,20,Fitness/Sports/Outdoors
+P00048,1,50000,10,Food and Beverage
+P00049,1,150000,20,Electronics
+P00050,1,300000,10,Children/Education
+P00051,1,85000,40,Fitness/Sports/Outdoors
+P00052,1,40000,40,Lifestyle/Home
+P00053,1,200000,30,Children/Education
+P00054,1,250000,33,Lifestyle/Home
+P00055,1,30000,20,Fashion/Beauty
+P00056,1,200000,25,Food and Beverage
+P00057,1,105000,30,Fashion/Beauty
+P00058,1,200000,15,Business Services
+P00059,1,48000,25,Food and Beverage
+P00060,1,200000,25,Fashion/Beauty
+P00061,1,90000,51,Children/Education
+P00062,1,86000,20,Children/Education
+P00063,1,150000,15,Fashion/Beauty
+P00064,1,125000,10,Green/CleanTech
+P00065,2,85000,10,Fashion/Beauty
+P00066,2,30000,5,Fitness/Sports/Outdoors
+P00067,2,200000,25,Food and Beverage
+P00068,2,300000,5,Food and Beverage
+P00069,2,100000,10,Children/Education
+P00070,2,500000,10,Health/Wellness
+P00071,2,500000,20,Fitness/Sports/Outdoors
+P00072,2,40000,20,Food and Beverage
+P00073,2,90000,25,Lifestyle/Home
+P00074,2,100000,20,Fashion/Beauty
+P00075,2,140000,15,Fitness/Sports/Outdoors
+P00076,2,150000,10,Lifestyle/Home
+P00077,2,50000,20,Food and Beverage
+P00078,2,50000,25,Fashion/Beauty
+P00079,2,50000,25,Travel
+P00080,2,25000,20,Food and Beverage
+P00081,2,100000,5,Automotive
+P00082,2,100000,30,Lifestyle/Home
+P00083,2,500000,30,Fashion/Beauty
+P00084,2,80000,20,Fashion/Beauty
+P00085,2,40000,25,Lifestyle/Home
+P00086,2,50000,25,Food and Beverage
+P00087,2,30000,20,Fashion/Beauty
+P00088,2,60000,20,Fitness/Sports/Outdoors
+P00089,2,50000,25,Fitness/Sports/Outdoors
+P00090,2,30000,15,Children/Education
+P00091,2,90000,20,Green/CleanTech
+P00092,2,500000,10,Media/Entertainment
+P00093,2,500000,40,Uncertain/Other
+P00094,2,150000,15,Electronics
+P00095,2,50000,25,Lifestyle/Home
+P00096,2,250000,15,Lifestyle/Home
+P00097,2,180000,45,Fashion/Beauty
+P00098,2,500000,20,Fashion/Beauty
+P00099,2,100000,15,Pet Products
+P00100,2,50000,15,Fashion/Beauty
+P00101,3,150000,15,Media/Entertainment
+P00102,3,60000,5,Food and Beverage
+P00103,3,100000,10,Business Services
+P00104,3,200000,10,Business Services
+P00105,3,10000,25,Technology/Software
+P00106,3,90000,40,Business Services
+P00107,3,100000,10,Automotive
+P00108,3,1500000,20,Media/Entertainment
+P00109,3,55000,20,Fashion/Beauty
+P00110,3,125000,10,Media/Entertainment
+P00111,3,100000,5,Fashion/Beauty
+P00112,3,50000,50,Electronics
+P00113,3,40000,30,Food and Beverage
+P00114,3,50000,25,Fashion/Beauty
+P00115,3,30000,35,Fashion/Beauty
+P00116,3,50000,25,Pet Products
+P00117,3,40000,20,Lifestyle/Home
+P00118,3,250000,20,Food and Beverage
+P00119,3,300000,15,Fashion/Beauty
+P00120,3,30000,25,Lifestyle/Home
+P00121,3,150000,15,Lifestyle/Home
+P00122,3,100000,25,Food and Beverage
+P00123,3,35000,20,Fashion/Beauty
+P00124,3,250000,25,Lifestyle/Home
+P00125,3,200000,20,Fashion/Beauty
+P00126,3,75000,25,Food and Beverage
+P00127,3,500000,15,Fashion/Beauty
+P00128,3,100000,50,Lifestyle/Home
+P00129,3,80000,51,Fashion/Beauty
+P00130,3,75000,12,Fashion/Beauty
+P00131,3,75000,15,Fitness/Sports/Outdoors
+P00132,3,150000,20,Lifestyle/Home
+P00133,3,150000,10,Fitness/Sports/Outdoors
+P00134,3,300000,5,Media/Entertainment
+P00135,3,100000,25,Fashion/Beauty
+P00136,3,75000,30,Food and Beverage
+P00137,3,300000,15,Fitness/Sports/Outdoors
+P00138,3,125000,15,Fashion/Beauty
+P00139,3,125000,15,Food and Beverage
+P00140,3,100000,51,Pet Products
+P00141,3,500000,20,Fitness/Sports/Outdoors
+P00142,3,200000,3,Food and Beverage
+P00143,3,300000,5,Food and Beverage
+P00144,3,1000000,10,Green/CleanTech
+P00145,3,100000,15,Children/Education
+P00146,3,50000,20,Fashion/Beauty
+P00147,3,540000,20,Fashion/Beauty
+P00148,3,57000,30,Fashion/Beauty
+P00149,3,500000,33,Fitness/Sports/Outdoors
+P00150,3,100000,30,Fashion/Beauty
+P00151,3,250000,15,Travel
+P00152,3,3000000,20,Fitness/Sports/Outdoors
+P00153,3,100000,20,Fitness/Sports/Outdoors
+P00154,3,50000,10,Food and Beverage
+P00155,3,50000,5,Fashion/Beauty
+P00156,3,200000,20,Media/Entertainment
+P00157,3,50000,10,Fashion/Beauty
+P00158,3,500000,33,Technology/Software
+P00159,3,250000,10,Fitness/Sports/Outdoors
+P00160,3,150000,30,Food and Beverage
+P00161,4,50000,10,Liquor/Alcohol
+P00162,4,125000,7,Lifestyle/Home
+P00163,4,200000,10,Business Services
+P00164,4,100000,10,Fashion/Beauty
+P00165,4,150000,10,Fitness/Sports/Outdoors
+P00166,4,50000,5,Technology/Software
+P00167,4,50000,10,Business Services
+P00168,4,250000,33,Food and Beverage
+P00169,4,100000,20,Fashion/Beauty
+P00170,4,100000,15,Health/Wellness
+P00171,4,500000,15,Children/Education
+P00172,4,200000,10,Food and Beverage
+P00173,4,40000,33,Lifestyle/Home
+P00174,4,150000,15,Food and Beverage
+P00175,4,85000,12,Lifestyle/Home
+P00176,4,2000000,10,Lifestyle/Home
+P00177,4,50000,25,Fashion/Beauty
+P00178,4,200000,10,Health/Wellness
+P00179,4,75000,25,Food and Beverage
+P00180,4,50000,40,Food and Beverage
+P00181,4,250000,15,Food and Beverage
+P00182,4,55000,5,Food and Beverage
+P00183,4,200000,10,Food and Beverage
+P00184,4,175000,15,Lifestyle/Home
+P00185,4,300000,10,Fitness/Sports/Outdoors
+P00186,4,100000,10,Lifestyle/Home
+P00187,4,60000,20,Fashion/Beauty
+P00188,4,125000,20,Pet Products
+P00189,4,65000,25,Children/Education
+P00190,4,90000,5,Food and Beverage
+P00191,4,25000,15,Pet Products
+P00192,4,150000,20,Uncertain/Other
+P00193,4,250000,15,Food and Beverage
+P00194,4,250000,10,Technology/Software
+P00195,4,150000,15,Technology/Software
+P00196,4,75000,10,Fashion/Beauty
+P00197,4,35000,10,Fashion/Beauty
+P00198,4,100000,25,Fashion/Beauty
+P00199,4,105000,20,Food and Beverage
+P00200,4,150000,30,Lifestyle/Home
+P00201,4,150000,15,Children/Education
+P00202,4,100000,20,Fashion/Beauty
+P00203,4,250000,5,Food and Beverage
+P00204,4,50000,15,Children/Education
+P00205,4,450000,25,Fashion/Beauty
+P00206,4,50000,30,Food and Beverage
+P00207,4,100000,33,Lifestyle/Home
+P00208,4,150000,5,Food and Beverage
+P00209,4,50000,10,Children/Education
+P00210,4,300000,12,Lifestyle/Home
+P00211,4,300000,12,Food and Beverage
+P00212,4,54000,26,Electronics
+P00213,4,40000,14,Children/Education
+P00214,4,400000,20,Children/Education
+P00215,4,400000,8,Fitness/Sports/Outdoors
+P00216,4,90000,15,Lifestyle/Home
+P00217,4,75000,10,Food and Beverage
+P00218,4,300000,20,Fashion/Beauty
+P00219,4,50000,100,Food and Beverage
+P00220,4,100000,15,Automotive
+P00221,4,1000000,12,Food and Beverage
+P00222,4,75000,25,Food and Beverage
+P00223,4,100000,30,Health/Wellness
+P00224,4,90000,20,Children/Education
+P00225,4,150000,35,Fashion/Beauty
+P00226,4,150000,10,Fashion/Beauty
+P00227,4,150000,5,Fitness/Sports/Outdoors
+P00228,4,70000,30,Fashion/Beauty
+P00229,4,250000,20,Food and Beverage
+P00230,4,80000,20,Health/Wellness
+P00231,4,250000,10,Health/Wellness
+P00232,4,200000,20,Lifestyle/Home
+P00233,4,120000,25,Fitness/Sports/Outdoors
+P00234,4,150000,10,Children/Education
+P00235,4,160000,20,Electronics
+P00236,4,100000,40,Lifestyle/Home
+P00237,4,100000,10,Fashion/Beauty
+P00238,4,300000,15,Automotive
+P00239,4,225000,25,Food and Beverage
+P00240,4,300000,10,Travel
+P00241,4,100000,10,Food and Beverage
+P00242,4,100000,15,Fashion/Beauty
+P00243,4,150000,20,Food and Beverage
+P00244,4,75000,20,Food and Beverage
+P00245,4,50000,20,Fashion/Beauty
+P00246,4,80000,20,Fitness/Sports/Outdoors
+P00247,4,2000000,22,Green/CleanTech
+P00248,4,200000,20,Food and Beverage
+P00249,4,75000,15,Food and Beverage
+P00250,4,400000,25,Lifestyle/Home
+P00251,4,130000,40,Pet Products
+P00252,4,300000,10,Media/Entertainment
+P00253,4,300000,20,Fitness/Sports/Outdoors
+P00254,4,250000,30,Food and Beverage
+P00255,4,5000000,34,Media/Entertainment
+P00256,4,150000,25,Fashion/Beauty
+P00257,4,100000,5,Fashion/Beauty
+P00258,4,100000,10,Travel
+P00259,4,100000,25,Food and Beverage
+P00260,4,25000,25,Pet Products
+P00261,4,250000,15,Business Services
+P00262,4,600000,10,Food and Beverage
+P00263,4,200000,10,Technology/Software
+P00264,5,250000,10,Food and Beverage
+P00265,5,300000,5,Technology/Software
+P00266,5,125000,20,Food and Beverage
+P00267,5,50000,20,Health/Wellness
+P00268,5,150000,33,Pet Products
+P00269,5,250000,10,Health/Wellness
+P00270,5,75000,20,Food and Beverage
+P00271,5,10000,10,Uncertain/Other
+P00272,5,200000,15,Travel
+P00273,5,300000,10,Food and Beverage
+P00274,5,35000,33,Children/Education
+P00275,5,50000,20,Food and Beverage
+P00276,5,30000,25,Lifestyle/Home
+P00277,5,100000,15,Fitness/Sports/Outdoors
+P00278,5,75000,10,Lifestyle/Home
+P00279,5,1000000,5,Technology/Software
+P00280,5,75000,15,Food and Beverage
+P00281,5,600000,7,Fashion/Beauty
+P00282,5,50000,20,Lifestyle/Home
+P00283,5,150000,25,Pet Products
+P00284,5,200000,20,Business Services
+P00285,5,2000000,10,Media/Entertainment
+P00286,5,90000,10,Lifestyle/Home
+P00287,5,50000,20,Uncertain/Other
+P00288,5,300000,15,Lifestyle/Home
+P00289,5,150000,20,Green/CleanTech
+P00290,5,400000,7,Green/CleanTech
+P00291,5,250000,20,Fitness/Sports/Outdoors
+P00292,5,250000,20,Lifestyle/Home
+P00293,5,160000,20,Food and Beverage
+P00294,5,500000,12.5,Health/Wellness
+P00295,5,200000,20,Pet Products
+P00296,5,110000,10,Children/Education
+P00297,5,150000,15,Food and Beverage
+P00298,5,700000,10,Lifestyle/Home
+P00299,5,500000,15,Technology/Software
+P00300,5,175000,10,Fashion/Beauty
+P00301,5,150000,15,Children/Education
+P00302,5,55000,12,Fashion/Beauty
+P00303,5,500000,20,Food and Beverage
+P00304,5,300000,15,Food and Beverage
+P00305,5,450000,15,Fashion/Beauty
+P00306,5,150000,30,Fitness/Sports/Outdoors
+P00307,5,2000000,10,Electronics
+P00308,5,100000,5,Fashion/Beauty
+P00309,5,50000,15,Lifestyle/Home
+P00310,5,45000,15,Fashion/Beauty
+P00311,5,125000,20,Lifestyle/Home
+P00312,5,150000,20,Technology/Software
+P00313,5,150000,10,Lifestyle/Home
+P00314,5,30000,20,Children/Education
+P00315,5,50000,10,Technology/Software
+P00316,5,175000,10,Children/Education
+P00317,5,125000,10,Technology/Software
+P00318,5,250000,30,Children/Education
+P00319,5,100000,20,Fashion/Beauty
+P00320,5,60000,5,Children/Education
+P00321,5,150000,10,Children/Education
+P00322,5,300000,20,Fitness/Sports/Outdoors
+P00323,5,200000,30,Health/Wellness
+P00324,5,50000,20,Food and Beverage
+P00325,5,90000,5,Technology/Software
+P00326,5,2000000,10,Fitness/Sports/Outdoors
+P00327,5,250000,10,Food and Beverage
+P00328,5,100000,15,Children/Education
+P00329,5,100000,25,Food and Beverage
+P00330,5,200000,5,Fitness/Sports/Outdoors
+P00331,5,50000,15,Food and Beverage
+P00332,5,200000,10,Lifestyle/Home
+P00333,5,500000,5,Health/Wellness
+P00334,5,75000,20,Lifestyle/Home
+P00335,5,100000,10,Technology/Software
+P00336,5,200000,25,Fashion/Beauty
+P00337,5,150000,10,Fitness/Sports/Outdoors
+P00338,5,80000,20,Children/Education
+P00339,5,75000,25,Fashion/Beauty
+P00340,5,150000,25,Food and Beverage
+P00341,5,100000,17.5,Health/Wellness
+P00342,5,100000,20,Technology/Software
+P00343,5,100000,20,Food and Beverage
+P00344,5,200000,10,Children/Education
+P00345,5,50000,5,Food and Beverage
+P00346,5,275000,30,Lifestyle/Home
+P00347,5,25000,20,Lifestyle/Home
+P00348,5,500000,4,Food and Beverage
+P00349,5,100000,30,Lifestyle/Home
+P00350,5,50000,10,Lifestyle/Home
+P00351,5,500000,10,Food and Beverage
+P00352,5,225000,15,Business Services
+P00353,5,375000,15,Fashion/Beauty
+P00354,5,75000,20,Fashion/Beauty
+P00355,5,500000,30,Food and Beverage
+P00356,5,125000,20,Children/Education
+P00357,5,250000,10,Food and Beverage
+P00358,5,150000,10,Lifestyle/Home
+P00359,5,100000,10,Technology/Software
+P00360,5,250000,15,Children/Education
+P00361,5,350000,15,Electronics
+P00362,5,75000,15,Children/Education
+P00363,5,250000,10,Food and Beverage
+P00364,5,1000000,10,Fitness/Sports/Outdoors
+P00365,5,75000,20,Health/Wellness
+P00366,5,50000,20,Fashion/Beauty
+P00367,5,1000000,10,Food and Beverage
+P00368,5,500000,10,Fashion/Beauty
+P00369,5,80000,30,Lifestyle/Home
+P00370,5,258000,3,Lifestyle/Home
+P00371,5,250000,10,Lifestyle/Home
+P00372,5,500000,12,Fitness/Sports/Outdoors
+P00373,5,150000,35,Food and Beverage
+P00374,5,200000,20,Food and Beverage
+P00375,5,250000,25,Fitness/Sports/Outdoors
+P00376,5,75000,15,Technology/Software
+P00377,5,50000,20,Lifestyle/Home
+P00378,5,125000,10,Children/Education
+P00379,5,400000,20,Food and Beverage
+P00380,6,200000,10,Children/Education
+P00381,6,200000,5,Fashion/Beauty
+P00382,6,200000,20,Fashion/Beauty
+P00383,6,200000,20,Electronics
+P00384,6,150000,15,Fitness/Sports/Outdoors
+P00385,6,500000,5,Children/Education
+P00386,6,75000,15,Lifestyle/Home
+P00387,6,125000,20,Lifestyle/Home
+P00388,6,25000,10,Pet Products
+P00389,6,260000,10,Children/Education
+P00390,6,60000,30,Children/Education
+P00391,6,150000,5,Fashion/Beauty
+P00392,6,35000,25,Children/Education
+P00393,6,150000,5,Lifestyle/Home
+P00394,6,285000,25,Food and Beverage
+P00395,6,100000,25,Lifestyle/Home
+P00396,6,600000,5,Fashion/Beauty
+P00397,6,300000,5,Fashion/Beauty
+P00398,6,100000,20,Children/Education
+P00399,6,100000,20,Fitness/Sports/Outdoors
+P00400,6,400000,10,Technology/Software
+P00401,6,200000,10,Food and Beverage
+P00402,6,500000,35,Food and Beverage
+P00403,6,250000,10,Technology/Software
+P00404,6,60000,10,Children/Education
+P00405,6,500000,5,Fitness/Sports/Outdoors
+P00406,6,1500000,5,Children/Education
+P00407,6,400000,15,Fashion/Beauty
+P00408,6,100000,20,Fitness/Sports/Outdoors
+P00409,6,150000,10,Food and Beverage
+P00410,6,200000,29,Fashion/Beauty
+P00411,6,75000,15,Pet Products
+P00412,6,125000,20,Food and Beverage
+P00413,6,350000,5,Lifestyle/Home
+P00414,6,200000,10,Food and Beverage
+P00415,6,100000,10,Lifestyle/Home
+P00416,6,100000,20,Food and Beverage
+P00417,6,160000,20,Lifestyle/Home
+P00418,6,100000,5,Food and Beverage
+P00419,6,100000,15,Food and Beverage
+P00420,6,500000,30,Lifestyle/Home
+P00421,6,500000,20,Fashion/Beauty
+P00422,6,2500000,10,Food and Beverage
+P00423,6,125000,20,Fashion/Beauty
+P00424,6,50000,10,Lifestyle/Home
+P00425,6,20000,20,Health/Wellness
+P00426,6,150000,10,Lifestyle/Home
+P00427,6,75000,20,Lifestyle/Home
+P00428,6,275000,11,Food and Beverage
+P00429,6,250000,10,Lifestyle/Home
+P00430,6,100000,20,Fashion/Beauty
+P00431,6,500000,5,Technology/Software
+P00432,6,100000,30,Fashion/Beauty
+P00433,6,75000,15,Lifestyle/Home
+P00434,6,150000,20,Food and Beverage
+P00435,6,50000,10,Children/Education
+P00436,6,100000,20,Pet Products
+P00437,6,250000,8,Lifestyle/Home
+P00438,6,360000,6,Fashion/Beauty
+P00439,6,100000,10,Lifestyle/Home
+P00440,6,300000,10,Food and Beverage
+P00441,6,300000,7.5,Technology/Software
+P00442,6,200000,20,Food and Beverage
+P00443,6,50000,5,Technology/Software
+P00444,6,150000,10,Pet Products
+P00445,6,110000,15,Lifestyle/Home
+P00446,6,75000,20,Fashion/Beauty
+P00447,6,250000,10,Lifestyle/Home
+P00448,6,50000,15,Food and Beverage
+P00449,6,75000,20,Children/Education
+P00450,6,125000,20,Fashion/Beauty
+P00451,6,750000,5,Pet Products
+P00452,6,80000,20,Fashion/Beauty
+P00453,6,60000,15,Children/Education
+P00454,6,300000,10,Fashion/Beauty
+P00455,6,250000,5,Fashion/Beauty
+P00456,6,200000,10,Travel
+P00457,6,40000,15,Children/Education
+P00458,6,750000,10,Lifestyle/Home
+P00459,6,110000,15,Fashion/Beauty
+P00460,6,125000,10,Food and Beverage
+P00461,6,200000,15,Automotive
+P00462,6,100000,20,Fashion/Beauty
+P00463,6,75000,10,Children/Education
+P00464,6,150000,20,Food and Beverage
+P00465,6,650000,5,Media/Entertainment
+P00466,6,75000,12,Lifestyle/Home
+P00467,6,500000,5,Fashion/Beauty
+P00468,6,60000,10,Food and Beverage
+P00469,6,2000000,13.5,Technology/Software
+P00470,6,150000,20,Pet Products
+P00471,6,250000,5,Fashion/Beauty
+P00472,6,100000,5,Children/Education
+P00473,6,400000,10,Lifestyle/Home
+P00474,6,100000,20,Children/Education
+P00475,6,200000,15,Fitness/Sports/Outdoors
+P00476,6,150000,20,Children/Education
+P00477,6,500000,5,Electronics
+P00478,6,350000,10,Technology/Software
+P00479,6,600000,25,Green/CleanTech
+P00480,6,725000,10,Media/Entertainment
+P00481,6,120000,18,Technology/Software
+P00482,6,200000,8,Fashion/Beauty
+P00483,6,100000,10,Fashion/Beauty
+P00484,6,5000000,50,Travel
+P00485,6,150000,20,Food and Beverage
+P00486,6,75000,20,Fitness/Sports/Outdoors
+P00487,6,150000,3.5,Fashion/Beauty
+P00488,6,100000,20,Lifestyle/Home
+P00489,6,400000,15,Lifestyle/Home
+P00490,6,3000000,10,Health/Wellness
+P00491,6,100000,10,Children/Education
+P00492,6,100000,5,Fitness/Sports/Outdoors
+P00493,6,100000,20,Pet Products
+P00494,6,300000,10,Green/CleanTech
+P00495,6,500000,10,Fitness/Sports/Outdoors
+P00496,7,200000,20,Children/Education
+P00497,7,1000000,3.5,Fitness/Sports/Outdoors
+P00498,7,100000,15,Food and Beverage
+P00499,7,200000,12.5,Technology/Software
+P00500,7,50000,10,Food and Beverage
+P00501,7,200000,10,Technology/Software
+P00502,7,300000,20,Fashion/Beauty
+P00503,7,150000,10,Food and Beverage
+P00504,7,250000,10,Fashion/Beauty
+P00505,7,300000,20,Technology/Software
+P00506,7,150000,10,Fashion/Beauty
+P00507,7,80000,20,Fashion/Beauty
+P00508,7,200000,10,Food and Beverage
+P00509,7,50000,15,Children/Education
+P00510,7,100000,20,Food and Beverage
+P00511,7,300000,10,Lifestyle/Home
+P00512,7,100000,15,Food and Beverage
+P00513,7,200000,20,Fashion/Beauty
+P00514,7,55000,25,Children/Education
+P00515,7,500000,20,Technology/Software
+P00516,7,200000,10,Technology/Software
+P00517,7,300000,10,Food and Beverage
+P00518,7,200000,8,Lifestyle/Home
+P00519,7,150000,15,Children/Education
+P00520,7,300000,15,Food and Beverage
+P00521,7,200000,10,Lifestyle/Home
+P00522,7,300000,10,Lifestyle/Home
+P00523,7,125000,15,Fitness/Sports/Outdoors
+P00524,7,100000,20,Lifestyle/Home
+P00525,7,150000,10,Lifestyle/Home
+P00526,7,85000,20,Fitness/Sports/Outdoors
+P00527,7,500000,10,Technology/Software
+P00528,7,160000,10,Fitness/Sports/Outdoors
+P00529,7,200000,10,Food and Beverage
+P00530,7,150000,15,Fashion/Beauty
+P00531,7,50000,20,Lifestyle/Home
+P00532,7,120000,20,Fitness/Sports/Outdoors
+P00533,7,425000,10,Fashion/Beauty
+P00534,7,250000,20,Fashion/Beauty
+P00535,7,1400000,5,Lifestyle/Home
+P00536,7,225000,25,Lifestyle/Home
+P00537,7,250000,25,Fashion/Beauty
+P00538,7,300000,10,Lifestyle/Home
+P00539,7,50000,10,Fashion/Beauty
+P00540,7,120000,40,Food and Beverage
+P00541,7,150000,15,Children/Education
+P00542,7,50000,25,Fashion/Beauty
+P00543,7,300000,7,Lifestyle/Home
+P00544,7,100000,20,Lifestyle/Home
+P00545,7,50000,5,Food and Beverage
+P00546,7,50000,20,Fashion/Beauty
+P00547,7,1000000,5,Food and Beverage
+P00548,7,700000,5,Technology/Software
+P00549,7,250000,2.5,Children/Education
+P00550,7,125000,10,Children/Education
+P00551,7,100000,20,Fashion/Beauty
+P00552,7,250000,20,Fitness/Sports/Outdoors
+P00553,7,200000,20,Technology/Software
+P00554,7,50000,5,Travel
+P00555,7,250000,10,Children/Education
+P00556,7,100000,20,Fashion/Beauty
+P00557,7,500000,5,Media/Entertainment
+P00558,7,150000,20,Lifestyle/Home
+P00559,7,150000,10,Fashion/Beauty
+P00560,7,1000000,15,Health/Wellness
+P00561,7,100000,10,Food and Beverage
+P00562,7,150000,20,Children/Education
+P00563,7,2500000,10,Fashion/Beauty
+P00564,7,1500000,8,Fitness/Sports/Outdoors
+P00565,7,1500000,15,Lifestyle/Home
+P00566,7,200000,25,Fitness/Sports/Outdoors
+P00567,7,100000,20,Green/CleanTech
+P00568,7,300000,10,Lifestyle/Home
+P00569,7,400000,10,Food and Beverage
+P00570,7,80000,10,Fitness/Sports/Outdoors
+P00571,7,200000,10,Fashion/Beauty
+P00572,7,750000,7.5,Health/Wellness
+P00573,7,100000,15,Health/Wellness
+P00574,7,250000,10,Fitness/Sports/Outdoors
+P00575,7,50000,10,Food and Beverage
+P00576,7,400000,16,Liquor/Alcohol
+P00577,7,175000,5,Fashion/Beauty
+P00578,7,100000,15,Lifestyle/Home
+P00579,7,250000,5,Pet Products
+P00580,7,100000,10,Liquor/Alcohol
+P00581,7,2000000,12.5,Food and Beverage
+P00582,7,100000,20,Food and Beverage
+P00583,7,500000,5,Pet Products
+P00584,7,200000,10,Pet Products
+P00585,7,100000,10,Children/Education
+P00586,7,25000,15,Uncertain/Other
+P00587,7,500000,10,Lifestyle/Home
+P00588,7,300000,10,Pet Products
+P00589,7,1000000,7.6,Fashion/Beauty
+P00590,7,500000,5,Technology/Software
+P00591,7,200000,15,Fitness/Sports/Outdoors
+P00592,7,50000,20,Food and Beverage
+P00593,7,750000,40,Media/Entertainment
+P00594,7,500000,20,Fitness/Sports/Outdoors
+P00595,7,400000,10,Children/Education
+P00596,7,100000,10,Fashion/Beauty
+P00597,7,400000,20,Uncertain/Other
+P00598,7,200000,10,Food and Beverage
+P00599,7,400000,4,Children/Education
+P00600,7,75000,20,Food and Beverage
+P00601,7,200000,10,Fashion/Beauty
+P00602,7,50000,20,Fashion/Beauty
+P00603,7,400000,16,Fitness/Sports/Outdoors
+P00604,7,300000,7.5,Fitness/Sports/Outdoors
+P00605,7,50000,20,Automotive
+P00606,7,100000,15,Fitness/Sports/Outdoors
+P00607,7,200000,10,Media/Entertainment
+P00608,7,100000,10,Fashion/Beauty
+P00609,7,50000,20,Food and Beverage
+P00610,7,200000,6,Lifestyle/Home
+P00611,7,500000,3.1,Liquor/Alcohol
+P00612,8,500000,4,Liquor/Alcohol
+P00613,8,400000,10,Food and Beverage
+P00614,8,500000,5,Fashion/Beauty
+P00615,8,100000,20,Technology/Software
+P00616,8,150000,20,Fashion/Beauty
+P00617,8,100000,10,Lifestyle/Home
+P00618,8,1000000,10,Food and Beverage
+P00619,8,150000,10,Fitness/Sports/Outdoors
+P00620,8,100000,20,Fashion/Beauty
+P00621,8,50000,20,Food and Beverage
+P00622,8,500000,5,Technology/Software
+P00623,8,200000,10,Fitness/Sports/Outdoors
+P00624,8,500000,10,Fashion/Beauty
+P00625,8,1000000,10,Food and Beverage
+P00626,8,500000,5,Food and Beverage
+P00627,8,55000,20,Fashion/Beauty
+P00628,8,100000,10,Children/Education
+P00629,8,200000,20,Food and Beverage
+P00630,8,75000,12,Lifestyle/Home
+P00631,8,100000,15,Pet Products
+P00632,8,150000,10,Food and Beverage
+P00633,8,500000,40,Travel
+P00634,8,800000,10,Health/Wellness
+P00635,8,50000,10,Media/Entertainment
+P00636,8,400000,10,Lifestyle/Home
+P00637,8,500000,20,Fashion/Beauty
+P00638,8,600000,3,Food and Beverage
+P00639,8,1000000,10,Technology/Software
+P00640,8,125000,5,Children/Education
+P00641,8,50000,10,Children/Education
+P00642,8,600000,15,Food and Beverage
+P00643,8,500000,10,Lifestyle/Home
+P00644,8,250000,10,Pet Products
+P00645,8,500000,5,Fashion/Beauty
+P00646,8,500000,5,Food and Beverage
+P00647,8,120000,20,Fitness/Sports/Outdoors
+P00648,8,750000,4,Fitness/Sports/Outdoors
+P00649,8,100000,10,Pet Products
+P00650,8,2000000,5,Food and Beverage
+P00651,8,250000,5,Food and Beverage
+P00652,8,150000,20,Children/Education
+P00653,8,150000,20,Fitness/Sports/Outdoors
+P00654,8,150000,10,Lifestyle/Home
+P00655,8,150000,20,Fitness/Sports/Outdoors
+P00656,8,300000,15,Pet Products
+P00657,8,125000,10,Fashion/Beauty
+P00658,8,250000,20,Food and Beverage
+P00659,8,200000,20,Children/Education
+P00660,8,75000,25,Lifestyle/Home
+P00661,8,100000,20,Children/Education
+P00662,8,200000,20,Fashion/Beauty
+P00663,8,100000,10,Fashion/Beauty
+P00664,8,100000,7,Food and Beverage
+P00665,8,100000,20,Media/Entertainment
+P00666,8,250000,6,Children/Education
+P00667,8,500000,5,Fitness/Sports/Outdoors
+P00668,8,50000,15,Fitness/Sports/Outdoors
+P00669,8,80000,15,Lifestyle/Home
+P00670,8,250000,5,Fitness/Sports/Outdoors
+P00671,8,350000,5,Lifestyle/Home
+P00672,8,100000,10,Children/Education
+P00673,8,75000,15,Health/Wellness
+P00674,8,75000,20,Food and Beverage
+P00675,8,250000,33,Fashion/Beauty
+P00676,8,250000,2.5,Children/Education
+P00677,8,150000,10,Green/CleanTech
+P00678,8,750000,10,Travel
+P00679,8,250000,3,Children/Education
+P00680,8,200000,8,Fitness/Sports/Outdoors
+P00681,8,375000,5,Health/Wellness
+P00682,8,300000,10,Technology/Software
+P00683,8,500000,10,Fashion/Beauty
+P00684,8,75000,20,Fashion/Beauty
+P00685,8,250000,10,Food and Beverage
+P00686,8,350000,8,Food and Beverage
+P00687,8,300000,10,Fashion/Beauty
+P00688,8,100000,10,Pet Products
+P00689,8,500000,10,Lifestyle/Home
+P00690,8,75000,12.5,Lifestyle/Home
+P00691,8,600000,10,Fitness/Sports/Outdoors
+P00692,8,100000,5,Technology/Software
+P00693,8,375000,5,Lifestyle/Home
+P00694,8,250000,8,Technology/Software
+P00695,8,500000,10,Fitness/Sports/Outdoors
+P00696,8,200000,13,Lifestyle/Home
+P00697,8,200000,20,Fitness/Sports/Outdoors
+P00698,8,250000,20,Fashion/Beauty
+P00699,8,150000,5,Fashion/Beauty
+P00700,8,700000,7,Fashion/Beauty
+P00701,8,500000,10,Fashion/Beauty
+P00702,8,250000,5,Food and Beverage
+P00703,8,75000,25,Lifestyle/Home
+P00704,8,500000,10,Media/Entertainment
+P00705,8,400000,10,Technology/Software
+P00706,8,30000,30,Fashion/Beauty
+P00707,8,75000,10,Fashion/Beauty
+P00708,9,60000,15,Fitness/Sports/Outdoors
+P00709,9,500000,20,Fitness/Sports/Outdoors
+P00710,9,175000,15,Fitness/Sports/Outdoors
+P00711,9,600000,5,Health/Wellness
+P00712,9,100000,5,Lifestyle/Home
+P00713,9,1250000,5,Food and Beverage
+P00714,9,200000,15,Media/Entertainment
+P00715,9,100000,10,Travel
+P00716,9,50000,10,Lifestyle/Home
+P00717,9,500000,7.5,Fashion/Beauty
+P00718,9,100000,10,Food and Beverage
+P00719,9,75000,30,Children/Education
+P00720,9,600000,12,Food and Beverage
+P00721,9,75000,10,Health/Wellness
+P00722,9,100000,15,Fitness/Sports/Outdoors
+P00723,9,200000,10,Fitness/Sports/Outdoors
+P00724,9,100000,12.5,Fashion/Beauty
+P00725,9,350000,10,Media/Entertainment
+P00726,9,80000,20,Lifestyle/Home
+P00727,9,120000,15,Fitness/Sports/Outdoors
+P00728,9,500000,10,Children/Education
+P00729,9,80000,15,Children/Education
+P00730,9,300000,5,Lifestyle/Home
+P00731,9,225000,10,Fitness/Sports/Outdoors
+P00732,9,500000,5,Fitness/Sports/Outdoors
+P00733,9,350000,10,Children/Education
+P00734,9,500000,2,Automotive
+P00735,9,500000,6,Children/Education
+P00736,9,100000,25,Fashion/Beauty
+P00737,9,85000,10,Children/Education
+P00738,9,800000,10,Lifestyle/Home
+P00739,9,150000,25,Food and Beverage
+P00740,9,500000,5,Pet Products
+P00741,9,150000,5,Technology/Software
+P00742,9,100000,5,Fitness/Sports/Outdoors
+P00743,9,150000,10,Fitness/Sports/Outdoors
+P00744,9,200000,10,Automotive
+P00745,9,100000,12.5,Health/Wellness
+P00746,9,500000,5,Fitness/Sports/Outdoors
+P00747,9,200000,5,Technology/Software
+P00748,9,75000,25,Food and Beverage
+P00749,9,300000,10,Fashion/Beauty
+P00750,9,175000,5,Children/Education
+P00751,9,100000,5,Lifestyle/Home
+P00752,9,200000,5,Technology/Software
+P00753,9,150000,10,Lifestyle/Home
+P00754,9,1000000,5,Health/Wellness
+P00755,9,300000,10,Food and Beverage
+P00756,9,50000,20,Fashion/Beauty
+P00757,9,100000,20,Lifestyle/Home
+P00758,9,300000,15,Media/Entertainment
+P00759,9,100000,10,Lifestyle/Home
+P00760,9,100000,10,Lifestyle/Home
+P00761,9,500000,40,Fitness/Sports/Outdoors
+P00762,9,800000,8,Lifestyle/Home
+P00763,9,250000,1.5,Fashion/Beauty
+P00764,9,100000,5,Lifestyle/Home
+P00765,9,400000,5,Green/CleanTech
+P00766,9,75000,15,Business Services
+P00767,9,200000,20,Lifestyle/Home
+P00768,9,150000,15,Food and Beverage
+P00769,9,499000,9,Pet Products
+P00770,9,150000,18,Fashion/Beauty
+P00771,9,95000,10,Fashion/Beauty
+P00772,9,250000,6.3,Business Services
+P00773,9,300000,10,Fitness/Sports/Outdoors
+P00774,9,150000,10,Food and Beverage
+P00775,9,60000,20,Pet Products
+P00776,9,150000,10,Fashion/Beauty
+P00777,9,500000,10,Lifestyle/Home
+P00778,9,100000,10,Fashion/Beauty
+P00779,9,400000,10,Food and Beverage
+P00780,9,250000,5,Children/Education
+P00781,9,150000,10,Lifestyle/Home
+P00782,9,200000,12.5,Fitness/Sports/Outdoors
+P00783,9,460000,10,Fashion/Beauty
+P00784,9,300000,15,Food and Beverage
+P00785,9,300000,10,Health/Wellness
+P00786,9,250000,15,Children/Education
+P00787,9,150000,15,Fitness/Sports/Outdoors
+P00788,9,600000,12,Food and Beverage
+P00789,9,50000,20,Fitness/Sports/Outdoors
+P00790,9,150000,20,Pet Products
+P00791,9,1000000,5,Food and Beverage
+P00792,9,750000,5,Lifestyle/Home
+P00793,9,300000,10,Food and Beverage
+P00794,9,500000,3,Lifestyle/Home
+P00795,9,500000,4.5,Food and Beverage
+P00796,9,350000,7,Lifestyle/Home
+P00797,9,50000,50,Lifestyle/Home
+P00798,9,250000,5,Fitness/Sports/Outdoors
+P00799,9,250000,7.5,Technology/Software
+P00800,9,200000,20,Fitness/Sports/Outdoors
+P00801,9,350000,10,Fashion/Beauty
+P00802,9,300000,10,Food and Beverage
+P00803,9,400000,10,Health/Wellness
+P00804,10,625000,5,Lifestyle/Home
+P00805,10,100000,20,Lifestyle/Home
+P00806,10,80000,15,Children/Education
+P00807,10,1000000,5,Lifestyle/Home
+P00808,10,150000,15,Food and Beverage
+P00809,10,300000,10,Children/Education
+P00810,10,200000,10,Fashion/Beauty
+P00811,10,250000,10,Pet Products
+P00812,10,500000,10,Food and Beverage
+P00813,10,100000,10,Technology/Software
+P00814,10,1500000,30,Food and Beverage
+P00815,10,100000,10,Lifestyle/Home
+P00816,10,500000,7,Health/Wellness
+P00817,10,300000,10,Health/Wellness
+P00818,10,250000,10,Food and Beverage
+P00819,10,250000,10,Fashion/Beauty
+P00820,10,300000,25,Fashion/Beauty
+P00821,10,200000,5,Technology/Software
+P00822,10,500000,10,Lifestyle/Home
+P00823,10,350000,10,Food and Beverage
+P00824,10,200000,20,Lifestyle/Home
+P00825,10,250000,10,Food and Beverage
+P00826,10,300000,10,Food and Beverage
+P00827,10,1000000,5,Liquor/Alcohol
+P00828,10,640000,8,Uncertain/Other
+P00829,10,50000,15,Fitness/Sports/Outdoors
+P00830,10,500000,20,Food and Beverage
+P00831,10,200000,10,Business Services
+P00832,10,250000,10,Uncertain/Other
+P00833,10,500000,4,Food and Beverage
+P00834,10,375000,8,Fitness/Sports/Outdoors
+P00835,10,400000,10,Food and Beverage
+P00836,10,150000,5,Automotive
+P00837,10,500000,8,Fitness/Sports/Outdoors
+P00838,10,50000,25,Food and Beverage
+P00839,10,200000,10,Children/Education
+P00840,10,150000,10,Fitness/Sports/Outdoors
+P00841,10,300000,10,Fashion/Beauty
+P00842,10,50000,20,Health/Wellness
+P00843,10,200000,7.5,Pet Products
+P00844,10,350000,25,Fashion/Beauty
+P00845,10,200000,20,Pet Products
+P00846,10,200000,15,Fashion/Beauty
+P00847,10,300000,10,Fashion/Beauty
+P00848,10,150000,5,Food and Beverage
+P00849,10,100000,10,Pet Products
+P00850,10,200000,2.5,Children/Education
+P00851,10,225000,15,Fashion/Beauty
+P00852,10,275000,5,Food and Beverage
+P00853,10,50000,13,Lifestyle/Home
+P00854,10,150000,8,Fashion/Beauty
+P00855,10,550000,15,Lifestyle/Home
+P00856,10,400000,10,Fashion/Beauty
+P00857,10,50000,20,Pet Products
+P00858,10,50000,15,Health/Wellness
+P00859,10,80000,33,Lifestyle/Home
+P00860,10,150000,5,Technology/Software
+P00861,10,250000,10,Food and Beverage
+P00862,10,200000,4,Technology/Software
+P00863,10,400000,10,Technology/Software
+P00864,10,500000,5,Health/Wellness
+P00865,10,150000,10,Children/Education
+P00866,10,100000,20,Pet Products
+P00867,10,550000,5,Pet Products
+P00868,10,250000,3,Fashion/Beauty
+P00869,10,200000,8,Food and Beverage
+P00870,10,100000,25,Automotive
+P00871,10,350000,10,Children/Education
+P00872,10,2000000,8,Food and Beverage
+P00873,10,500000,6,Lifestyle/Home
+P00874,10,100000,10,Lifestyle/Home
+P00875,10,600000,8,Children/Education
+P00876,10,100000,20,Media/Entertainment
+P00877,10,500000,20,Food and Beverage
+P00878,10,400000,10,Lifestyle/Home
+P00879,10,500000,10,Lifestyle/Home
+P00880,10,400000,10,Food and Beverage
+P00881,10,500000,3.5,Business Services
+P00882,10,150000,15,Fashion/Beauty
+P00883,10,500000,10,Health/Wellness
+P00884,10,250000,15,Fashion/Beauty
+P00885,10,250000,5,Pet Products
+P00886,10,80000,20,Food and Beverage
+P00887,10,250000,5,Fitness/Sports/Outdoors
+P00888,10,150000,7.5,Lifestyle/Home
+P00889,10,45000,15,Automotive
+P00890,10,450000,10,Food and Beverage
+P00891,10,350000,10,Lifestyle/Home
+P00892,10,250000,7.5,Food and Beverage
+P00893,10,500000,5,Fashion/Beauty
+P00894,10,100000,16,Lifestyle/Home
+P00895,10,250000,10,Pet Products
+P00896,11,270000,2,Lifestyle/Home
+P00897,11,300000,10,Food and Beverage
+P00898,11,500000,20,Health/Wellness
+P00899,11,50000,50,Children/Education
+P00900,11,1000000,5,Health/Wellness
+P00901,11,500000,10,Food and Beverage
+P00902,11,750000,10,Health/Wellness
+P00903,11,200000,20,Health/Wellness
+P00904,11,600000,5,Business Services
+P00905,11,500000,7,Technology/Software
+P00906,11,150000,10,Fashion/Beauty
+P00907,11,125000,20,Children/Education
+P00908,11,250000,2.5,Food and Beverage
+P00909,11,150000,10,Health/Wellness
+P00910,11,150000,10,Lifestyle/Home
+P00911,11,400000,15,Business Services
+P00912,11,300000,8,Fashion/Beauty
+P00913,11,150000,10,Health/Wellness
+P00914,11,250000,10,Fitness/Sports/Outdoors
+P00915,11,150000,20,Business Services
+P00916,11,125000,5,Health/Wellness
+P00917,11,325000,10,Food and Beverage
+P00918,11,300000,10,Lifestyle/Home
+P00919,11,40000,15,Lifestyle/Home
+P00920,11,400000,10,Food and Beverage
+P00921,11,150000,15,Fashion/Beauty
+P00922,11,200000,15,Lifestyle/Home
+P00923,11,250000,17,Pet Products
+P00924,11,500000,2,Pet Products
+P00925,11,750000,4,Lifestyle/Home
+P00926,11,100000,10,Food and Beverage
+P00927,11,300000,15,Fitness/Sports/Outdoors
+P00928,11,200000,7,Business Services
+P00929,11,150000,10,Business Services
+P00930,11,400000,10,Lifestyle/Home
+P00931,11,150000,15,Lifestyle/Home
+P00932,11,800000,6,Lifestyle/Home
+P00933,11,600000,15,Fashion/Beauty
+P00934,11,400000,20,Children/Education
+P00935,11,125000,20,Fitness/Sports/Outdoors
+P00936,11,400000,10,Health/Wellness
+P00937,11,100000,10,Business Services
+P00938,11,30000,15,Fashion/Beauty
+P00939,11,100000,20,Food and Beverage
+P00940,11,350000,5,Food and Beverage
+P00941,11,250000,7,Food and Beverage
+P00942,11,350000,7,Children/Education
+P00943,11,200000,20,Fitness/Sports/Outdoors
+P00944,11,500000,2.5,Fashion/Beauty
+P00945,11,400000,10,Fitness/Sports/Outdoors
+P00946,11,500000,10,Food and Beverage
+P00947,11,100000,20,Food and Beverage
+P00948,11,500000,5,Business Services
+P00949,11,325000,5,Health/Wellness
+P00950,11,400000,10,Health/Wellness
+P00951,11,180000,18,Food and Beverage
+P00952,11,300000,5,Fitness/Sports/Outdoors
+P00953,11,200000,8,Food and Beverage
+P00954,11,120000,10,Lifestyle/Home
+P00955,11,100000,33.3,Children/Education
+P00956,11,200000,10,Food and Beverage
+P00957,11,300000,10,Fitness/Sports/Outdoors
+P00958,11,150000,10,Lifestyle/Home
+P00959,11,100000,14,Lifestyle/Home
+P00960,11,1000000,8,Children/Education
+P00961,11,150000,10,Business Services
+P00962,11,115000,15,Lifestyle/Home
+P00963,11,125000,20,Food and Beverage
+P00964,11,300000,10,Fashion/Beauty
+P00965,11,150000,10,Lifestyle/Home
+P00966,11,200000,15,Fashion/Beauty
+P00967,11,100000,20,Business Services
+P00968,11,500000,5,Food and Beverage
+P00969,11,750000,5,Food and Beverage
+P00970,11,100000,10,Lifestyle/Home
+P00971,11,90000,15,Children/Education
+P00972,11,250000,10,Lifestyle/Home
+P00973,11,50000,12,Fitness/Sports/Outdoors
+P00974,11,200000,15,Food and Beverage
+P00975,11,300000,15,Business Services
+P00976,11,500000,5,Health/Wellness
+P00977,11,500000,8,Technology/Software
+P00978,11,100000,10,Lifestyle/Home
+P00979,11,300000,10,Technology/Software
+P00980,11,100000,10,Fashion/Beauty
+P00981,11,50000,15,Children/Education
+P00982,11,100000,15,Fashion/Beauty
+P00983,11,100000,20,Fashion/Beauty
+P00984,11,500000,5,Business Services
+P00985,11,300000,10,Lifestyle/Home
+P00986,11,400000,10,Food and Beverage
+P00987,11,75000,15,Lifestyle/Home
+P00988,11,400000,7,Fitness/Sports/Outdoors
+P00989,11,100000,10,Children/Education
+P00990,11,500000,10,Food and Beverage
+P00991,11,60000,10,Health/Wellness
+P00992,12,150000,17.5,Business Services
+P00993,12,1000000,6,Business Services
+P00994,12,300000,10,Lifestyle/Home
+P00995,12,600000,4,Lifestyle/Home
+P00996,12,500000,5,Lifestyle/Home
+P00997,12,150000,10,Food and Beverage
+P00998,12,250000,12,Lifestyle/Home
+P00999,12,300000,10,Food and Beverage
+P01000,12,150000,10,Lifestyle/Home
+P01001,12,325000,10,Lifestyle/Home
+P01002,12,125000,10,Food and Beverage
+P01003,12,900000,2,Fitness/Sports/Outdoors
+P01004,12,250000,20,Food and Beverage
+P01005,12,200000,8,Food and Beverage
+P01006,12,100000,20,Lifestyle/Home
+P01007,12,100000,20,Electronics
+P01008,12,250000,15,Fitness/Sports/Outdoors
+P01009,12,200000,10,Health/Wellness
+P01010,12,100000,15,Fashion/Beauty
+P01011,12,750000,20,Food and Beverage
+P01012,12,300000,10,Food and Beverage
+P01013,12,200000,20,Pet Products
+P01014,12,200000,10,Food and Beverage
+P01015,12,200000,10,Lifestyle/Home
+P01016,12,150000,10,Fashion/Beauty
+P01017,12,200000,10,Lifestyle/Home
+P01018,12,200000,10,Fitness/Sports/Outdoors
+P01019,12,100000,10,Lifestyle/Home
+P01020,12,800000,8,Food and Beverage
+P01021,12,200000,10,Automotive
+P01022,12,225000,15,Lifestyle/Home
+P01023,12,500000,10,Children/Education
+P01024,12,350000,20,Food and Beverage
+P01025,12,500000,2.5,Lifestyle/Home
+P01026,12,50000,10,Food and Beverage
+P01027,12,600000,8,Fitness/Sports/Outdoors
+P01028,12,200000,10,Food and Beverage
+P01029,12,250000,5,Fashion/Beauty
+P01030,12,200000,10,Fashion/Beauty
+P01031,12,120000,20,Lifestyle/Home
+P01032,12,200000,5,Food and Beverage
+P01033,12,1000000,10,Food and Beverage
+P01034,12,150000,5,Food and Beverage
+P01035,12,120000,10,Children/Education
+P01036,12,150000,15,Lifestyle/Home
+P01037,12,60000,20,Food and Beverage
+P01038,12,400000,10,Food and Beverage
+P01039,12,250000,10,Health/Wellness
+P01040,12,212000,10,Lifestyle/Home
+P01041,12,125000,5,Food and Beverage
+P01042,12,50000,20,Food and Beverage
+P01043,12,300000,10,Food and Beverage
+P01044,12,500000,5,Fashion/Beauty
+P01045,12,400000,5,Food and Beverage
+P01046,12,50000,30,Fitness/Sports/Outdoors
+P01047,12,100000,10,Food and Beverage
+P01048,12,150000,10,Lifestyle/Home
+P01049,12,300000,10,Food and Beverage
+P01050,12,150000,5,Pet Products
+P01051,12,400000,4,Technology/Software
+P01052,12,500000,7,Food and Beverage
+P01053,12,300000,7,Health/Wellness
+P01054,12,25000,25,Food and Beverage
+P01055,12,250000,5,Children/Education
+P01056,12,250000,5,Food and Beverage
+P01057,12,150000,15,Food and Beverage
+P01058,12,100000,10,Fitness/Sports/Outdoors
+P01059,12,100000,10,Uncertain/Other
+P01060,12,1000000,5,Food and Beverage
+P01061,12,75000,20,Fashion/Beauty
+P01062,12,500000,5,Fashion/Beauty
+P01063,12,250000,10,Automotive
+P01064,12,300000,3,Lifestyle/Home
+P01065,12,150000,15,Uncertain/Other
+P01066,12,150000,7,Food and Beverage
+P01067,12,500000,10,Electronics
+P01068,12,75000,5,Fashion/Beauty
+P01069,12,75000,10,Lifestyle/Home
+P01070,12,100000,20,Fashion/Beauty
+P01071,12,600000,10,Pet Products
+P01072,12,500000,5,Food and Beverage
+P01073,12,200000,10,Lifestyle/Home
+P01074,12,100000,20,Food and Beverage
+P01075,12,500000,1,Health/Wellness
+P01076,12,500000,5,Uncertain/Other
+P01077,12,100000,10,Lifestyle/Home
+P01078,12,150000,10,Food and Beverage
+P01079,12,150000,10,Lifestyle/Home
+P01080,12,250000,5,Business Services
+P01081,12,300000,12,Food and Beverage
+P01082,12,200000,8,Fashion/Beauty
+P01083,12,500000,2,Liquor/Alcohol
+P01084,12,400000,5,Lifestyle/Home
+P01085,12,300000,10,Fitness/Sports/Outdoors
+P01086,12,200000,20,Food and Beverage
+P01087,12,100000,15,Lifestyle/Home
+P01088,12,500000,10,Uncertain/Other
+P01089,12,600000,4,Food and Beverage
+P01090,12,200000,10,Lifestyle/Home
+P01091,12,300000,10,Uncertain/Other
+P01092,13,200000,10,Fashion/Beauty
+P01093,13,500000,3,Food and Beverage
+P01094,13,150000,15,Lifestyle/Home
+P01095,13,500000,2.5,Fashion/Beauty
+P01096,13,400000,10,Lifestyle/Home
+P01097,13,200000,10,Electronics
+P01098,13,400000,10,Food and Beverage
+P01099,13,375000,15,Fashion/Beauty
+P01100,13,100000,8,Children/Education
+P01101,13,375000,5,Food and Beverage
+P01102,13,50000,10,Lifestyle/Home
+P01103,13,500000,7,Food and Beverage
+P01104,13,500000,2.5,Fitness/Sports/Outdoors
+P01105,13,300000,20,Technology/Software
+P01106,13,100000,10,Lifestyle/Home
+P01107,13,250000,10,Fashion/Beauty
+P01108,13,200000,5,Technology/Software
+P01109,13,200000,5,Lifestyle/Home
+P01110,13,150000,20,Technology/Software
+P01111,13,300000,10,Fashion/Beauty
+P01112,13,200000,15,Food and Beverage
+P01113,13,150000,10,Lifestyle/Home
+P01114,13,300000,10,Food and Beverage
+P01115,13,300000,8,Lifestyle/Home
+P01116,13,500000,5,Lifestyle/Home
+P01117,13,400000,5,Lifestyle/Home
+P01118,13,150000,10,Fashion/Beauty
+P01119,13,150000,10,Food and Beverage
+P01120,13,200000,20,Lifestyle/Home
+P01121,13,90000,5,Fashion/Beauty
+P01122,13,125000,25,Lifestyle/Home
+P01123,13,150000,30,Lifestyle/Home
+P01124,13,500000,2.5,Health/Wellness
+P01125,13,250000,25,Food and Beverage
+P01126,13,200000,10,Health/Wellness
+P01127,13,200000,10,Lifestyle/Home
+P01128,13,200000,10,Lifestyle/Home
+P01129,13,500000,2.5,Automotive
+P01130,13,500000,15,Technology/Software
+P01131,13,500000,5,Media/Entertainment
+P01132,13,350000,2.5,Lifestyle/Home
+P01133,13,600000,7.5,Food and Beverage
+P01134,13,200000,5,Fashion/Beauty
+P01135,13,200000,15,Lifestyle/Home
+P01136,13,400000,10,Fashion/Beauty
+P01137,13,500000,10,Fitness/Sports/Outdoors
+P01138,13,250000,10,Health/Wellness
+P01139,13,250000,5,Lifestyle/Home
+P01140,13,300000,10,Lifestyle/Home
+P01141,13,250000,10,Health/Wellness
+P01142,13,100000,20,Health/Wellness
+P01143,13,1000000,1,Uncertain/Other
+P01144,13,150000,6,Fashion/Beauty
+P01145,13,75000,40,Health/Wellness
+P01146,13,300000,10,Food and Beverage
+P01147,13,100000,10,Food and Beverage
+P01148,13,300000,5,Fashion/Beauty
+P01149,13,50000,25,Fitness/Sports/Outdoors
+P01150,13,150000,15,Fashion/Beauty
+P01151,13,175000,10,Fashion/Beauty
+P01152,13,1000000,6,Business Services
+P01153,13,750000,7.5,Lifestyle/Home
+P01154,13,300000,5,Business Services
+P01155,13,600000,6,Business Services
+P01156,13,225000,2.5,Fashion/Beauty
+P01157,13,150000,10,Pet Products
+P01158,13,150000,10,Food and Beverage
+P01159,13,250000,3,Fitness/Sports/Outdoors
+P01160,13,300000,15,Lifestyle/Home
+P01161,13,500000,2,Food and Beverage
+P01162,13,75000,15,Children/Education
+P01163,13,100000,6,Fashion/Beauty
+P01164,13,300000,10,Uncertain/Other
+P01165,13,240000,6,Pet Products
+P01166,13,200000,15,Business Services
+P01167,13,500000,5,Food and Beverage
+P01168,13,200000,10,Pet Products
+P01169,13,300000,15,Children/Education
+P01170,13,25000,20,Fashion/Beauty
+P01171,13,75000,7.5,Children/Education
+P01172,13,1000000,3,Food and Beverage
+P01173,13,1200000,5,Health/Wellness
+P01174,13,100000,20,Food and Beverage
+P01175,13,500000,10,Fitness/Sports/Outdoors
+P01176,13,500000,10,Food and Beverage
+P01177,13,88000,22,Business Services
+P01178,13,200000,5,Food and Beverage
+P01179,13,150000,10,Fashion/Beauty
+P01180,13,600000,5,Fashion/Beauty
+P01181,13,100000,10,Business Services
+P01182,13,400000,6,Pet Products
+P01183,13,300000,10,Liquor/Alcohol
+P01184,13,500000,5,Food and Beverage
+P01185,13,650000,5,Fitness/Sports/Outdoors
+P01186,13,100000,10,Fitness/Sports/Outdoors
+P01187,13,2500000,5,Food and Beverage
+P01188,14,200000,5,Lifestyle/Home
+P01189,14,400000,5,Children/Education
+P01190,14,100000,10,Food and Beverage
+P01191,14,100000,10,Lifestyle/Home
+P01192,14,250000,10,Electronics
+P01193,14,200000,15,Lifestyle/Home
+P01194,14,250000,5,Lifestyle/Home
+P01195,14,100000,10,Food and Beverage
+P01196,14,350000,10,Children/Education
+P01197,14,300000,10,Lifestyle/Home
+P01198,14,200000,10,Food and Beverage
+P01199,14,500000,10,Lifestyle/Home
+P01200,14,500000,10,Lifestyle/Home
+P01201,14,250000,5,Food and Beverage
+P01202,14,250000,5,Children/Education
+P01203,14,200000,10,Fashion/Beauty
+P01204,14,100000,20,Children/Education
+P01205,14,200000,10,Lifestyle/Home
+P01206,14,250000,10,Fashion/Beauty
+P01207,14,150000,10,Food and Beverage
+P01208,14,300000,10,Food and Beverage
+P01209,14,300000,4,Fashion/Beauty
+P01210,14,185000,8,Food and Beverage
+P01211,14,200000,5,Fashion/Beauty
+P01212,14,200000,15,Fitness/Sports/Outdoors
+P01213,14,300000,10,Lifestyle/Home
+P01214,14,300000,5,Food and Beverage
+P01215,14,75000,10,Lifestyle/Home
+P01216,14,150000,15,Uncertain/Other
+P01217,14,60000,20,Lifestyle/Home
+P01218,14,150000,10,Lifestyle/Home
+P01219,14,300000,5,Technology/Software
+P01220,14,100000,10,Children/Education
+P01221,14,200000,20,Lifestyle/Home
+P01222,14,250000,10,Lifestyle/Home
+P01223,14,14000,15,Food and Beverage
+P01224,14,300000,3,Food and Beverage
+P01225,14,250000,5,Children/Education
+P01226,14,300000,5,Lifestyle/Home
+P01227,14,250000,5,Lifestyle/Home
+P01228,14,100000,5,Health/Wellness
+P01229,14,500000,5,Food and Beverage
+P01230,14,500000,2.5,Health/Wellness
+P01231,14,500000,5,Lifestyle/Home
+P01232,14,130000,8,Food and Beverage
+P01233,14,400000,7,Food and Beverage
+P01234,14,300000,5,Health/Wellness
+P01235,14,250000,10,Lifestyle/Home
+P01236,14,150000,20,Lifestyle/Home
+P01237,14,40000,25,Technology/Software
+P01238,14,500000,10,Lifestyle/Home
+P01239,14,350000,5,Food and Beverage
+P01240,14,250000,5,Health/Wellness
+P01241,14,300000,15,Fashion/Beauty
+P01242,14,200000,30,Health/Wellness
+P01243,14,150000,20,Fashion/Beauty
+P01244,14,150000,10,Health/Wellness
+P01245,14,400000,5,Fashion/Beauty
+P01246,14,250000,12,Lifestyle/Home
+P01247,14,100000,10,Pet Products
+P01248,14,250000,5,Food and Beverage
+P01249,14,500000,5,Children/Education
+P01250,14,350000,5,Automotive
+P01251,14,200000,10,Food and Beverage
+P01252,14,250000,8,Technology/Software
+P01253,14,200000,20,Automotive
+P01254,14,1000000,5,Technology/Software
+P01255,14,200000,10,Uncertain/Other
+P01256,14,200000,10,Lifestyle/Home
+P01257,14,250000,6,Food and Beverage
+P01258,14,100000,5,Food and Beverage
+P01259,14,400000,5,Uncertain/Other
+P01260,14,400000,10,Children/Education
+P01261,14,200000,15,Lifestyle/Home
+P01262,14,500000,5,Food and Beverage
+P01263,14,200000,10,Food and Beverage
+P01264,14,150000,10,Children/Education
+P01265,14,500000,5,Food and Beverage
+P01266,14,250000,5,Fashion/Beauty
+P01267,14,80000,15,Food and Beverage
+P01268,14,400000,5,Fashion/Beauty
+P01269,14,250000,10,Fashion/Beauty
+P01270,14,250000,17,Food and Beverage
+P01271,14,70000,30,Fashion/Beauty
+P01272,14,500000,10,Lifestyle/Home
+P01273,14,25000,5,Lifestyle/Home
+P01274,14,300000,15,Fashion/Beauty
+P01275,15,500000,5,Food and Beverage
+P01276,15,75000,10,Lifestyle/Home
+P01277,15,250000,10,Health/Wellness
+P01278,15,200000,7.5,Food and Beverage
+P01279,15,200000,10,Uncertain/Other
+P01280,15,250000,10,Fashion/Beauty
+P01281,15,2000000,5,Business Services
+P01282,15,100000,5,Food and Beverage
+P01283,15,150000,10,Technology/Software
+P01284,15,200000,10,Food and Beverage
+P01285,15,50000,20,Fitness/Sports/Outdoors
+P01286,15,100000,2,Business Services
+P01287,15,400000,7,Food and Beverage
+P01288,15,250000,10,Fitness/Sports/Outdoors
+P01289,15,150000,5,Fitness/Sports/Outdoors
+P01290,15,75000,10,Pet Products
+P01291,15,150000,8,Uncertain/Other
+P01292,15,250000,20,Fitness/Sports/Outdoors
+P01293,15,250000,15,Fitness/Sports/Outdoors
+P01294,15,300000,5,Food and Beverage
+P01295,15,65000,10,Fitness/Sports/Outdoors
+P01296,15,75000,10,Media/Entertainment
+P01297,15,250000,10,Fashion/Beauty
+P01298,15,100000,20,Uncertain/Other
+P01299,15,300000,10,Fitness/Sports/Outdoors
+P01300,15,500000,10,Children/Education
+P01301,15,200000,10,Fashion/Beauty
+P01302,15,100000,10,Food and Beverage
+P01303,15,200000,10,Food and Beverage
+P01304,15,50000,10,Media/Entertainment
+P01305,15,200000,10,Children/Education
+P01306,15,250000,5,Uncertain/Other
+P01307,15,500000,8,Liquor/Alcohol
+P01308,15,750000,5,Food and Beverage
+P01309,15,80000,10,Fashion/Beauty
+P01310,15,300000,5,Fashion/Beauty
+P01311,15,250000,10,Fitness/Sports/Outdoors
+P01312,15,75000,20,Children/Education
+P01313,15,350000,4,Food and Beverage
+P01314,15,250000,10,Food and Beverage
+P01315,15,300000,3.5,Food and Beverage
+P01316,15,150000,8,Lifestyle/Home
+P01317,15,100000,10,Lifestyle/Home
+P01318,15,100000,10,Lifestyle/Home
+P01319,15,50000,10,Pet Products
+P01320,15,125000,10,Children/Education
+P01321,15,75000,10,Liquor/Alcohol
+P01322,15,150000,7.5,Food and Beverage
+P01323,15,80000,25,Lifestyle/Home
+P01324,15,250000,4,Pet Products
+P01325,15,400000,6.5,Lifestyle/Home
+P01326,15,350000,10,Lifestyle/Home
+P01327,15,300000,10,Technology/Software
+P01328,15,100000,10,Lifestyle/Home
+P01329,15,250000,20,Pet Products
+P01330,15,100000,20,Pet Products
+P01331,15,50000,10,Lifestyle/Home
+P01332,15,1000000,2,Health/Wellness
+P01333,15,600000,2,Lifestyle/Home
+P01334,15,250000,2.5,Pet Products
+P01335,15,250000,5,Food and Beverage
+P01336,15,50000,15,Food and Beverage
+P01337,15,350000,5,Technology/Software
+P01338,15,400000,10,Lifestyle/Home
+P01339,15,250000,10,Lifestyle/Home
+P01340,15,500000,4,Electronics
+P01341,15,100000,10,Lifestyle/Home
+P01342,15,200000,10,Food and Beverage
+P01343,15,350000,5,Uncertain/Other
+P01344,15,500000,2.5,Technology/Software
+P01345,15,400000,5,Lifestyle/Home
+P01346,15,200000,5,Fitness/Sports/Outdoors
+P01347,15,150000,5,Lifestyle/Home
+P01348,15,150000,15,Children/Education
+P01349,15,150000,10,Fashion/Beauty
+P01350,15,150000,5,Fitness/Sports/Outdoors
+P01351,15,100000,10,Fitness/Sports/Outdoors
+P01352,15,300000,5,Business Services
+P01353,15,200000,5,Fashion/Beauty
+P01354,15,500000,5,Fitness/Sports/Outdoors
+P01355,15,125000,5,Fashion/Beauty
+P01356,15,100000,20,Fitness/Sports/Outdoors
+P01357,15,1500000,5,Food and Beverage
+P01358,15,100000,10,Food and Beverage
+P01359,15,500000,2,Food and Beverage
+P01360,15,500000,4,Lifestyle/Home
+P01361,15,250000,5,Lifestyle/Home
+P01362,16,500000,5,Food and Beverage
+P01363,16,100000,15.87,Fashion/Beauty
+P01364,16,150000,5,Fitness/Sports/Outdoors
+P01365,16,750000,5,Fitness/Sports/Outdoors
+P01366,16,300000,7.5,Children/Education
+P01367,16,350000,8,Lifestyle/Home
+P01368,16,1000000,10,Fitness/Sports/Outdoors
+P01369,16,250000,5,Food and Beverage
+P01370,16,300000,6,Fashion/Beauty
+P01371,16,500000,5,Fashion/Beauty
+P01372,16,100000,10,Food and Beverage
+P01373,16,200000,10,Fitness/Sports/Outdoors
+P01374,16,150000,10,Food and Beverage
+P01375,16,175000,2.5,Food and Beverage
+P01376,16,150000,35,Fitness/Sports/Outdoors
+P01377,16,250000,10,Fashion/Beauty
+P01378,16,250000,5,Children/Education
+P01379,16,400000,4,Fitness/Sports/Outdoors
+P01380,16,350000,5,Children/Education
+P01381,16,500000,5,Food and Beverage
+P01382,16,150000,10,Fitness/Sports/Outdoors
+P01383,16,400000,10,Liquor/Alcohol
+P01384,16,75000,15,Fashion/Beauty
+P01385,16,150000,10,Business Services
+P01386,16,350000,10,Lifestyle/Home
+P01387,16,75000,10,Business Services
+P01388,16,45000,10,Lifestyle/Home
+P01389,16,100000,10,Fashion/Beauty
+P01390,16,200000,10,Green/CleanTech
+P01391,16,500000,10,Food and Beverage
+P01392,16,200000,5,Fashion/Beauty
+P01393,16,400000,10,Lifestyle/Home
+P01394,16,400000,5,Lifestyle/Home
+P01395,16,150000,5,Lifestyle/Home
+P01396,16,200000,5,Fitness/Sports/Outdoors
+P01397,16,100000,5,Fitness/Sports/Outdoors
+P01398,16,300000,10,Fashion/Beauty
+P01399,16,350000,5,Children/Education
+P01400,16,100000,10,Children/Education
+P01401,16,343000,5,Lifestyle/Home
+P01402,16,100000,10,Children/Education
+P01403,16,100000,20,Lifestyle/Home
+P01404,16,100000,10,Children/Education
+P01405,16,600000,10,Food and Beverage
+P01406,16,150000,10,Pet Products
+P01407,16,150000,5,Food and Beverage
+P01408,16,50000,5,Children/Education
+P01409,16,300000,5,Lifestyle/Home
+P01410,16,200000,10,Lifestyle/Home
+P01411,16,100000,5,Fashion/Beauty
+P01412,16,300000,10,Business Services
+P01413,16,200000,10,Fitness/Sports/Outdoors
+P01414,16,500000,2.5,Fitness/Sports/Outdoors
+P01415,16,1500000,5,Fashion/Beauty
+P01416,16,250000,10,Food and Beverage
+P01417,16,200000,10,Fitness/Sports/Outdoors
+P01418,16,250000,10,Media/Entertainment
+P01419,16,200000,10,Green/CleanTech
+P01420,16,500000,5,Media/Entertainment
+P01421,16,120000,10,Lifestyle/Home
+P01422,16,400000,4,Green/CleanTech
+P01423,16,300000,15,Food and Beverage
+P01424,16,200000,5,Pet Products
+P01425,16,150000,5,Fashion/Beauty
+P01426,16,100000,10,Pet Products
+P01427,16,100000,15,Fashion/Beauty
+P01428,16,150000,5,Food and Beverage
+P01429,16,250000,10,Lifestyle/Home
+P01430,16,350000,15,Electronics
+P01431,16,90000,15,Lifestyle/Home
+P01432,16,600000,3,Electronics
+P01433,16,300000,8,Food and Beverage
+P01434,16,500000,5,Fashion/Beauty
+P01435,16,250000,5,Children/Education
+P01436,16,275000,10,Children/Education
+P01437,16,300000,10,Fitness/Sports/Outdoors
+P01438,16,500000,5,Lifestyle/Home
+P01439,16,250000,10,Pet Products
+P01440,16,150000,5,Food and Beverage
+P01441,16,300000,5,Fitness/Sports/Outdoors
+P01442,17,500000,4,Fashion/Beauty
+P01443,17,250000,10,Fashion/Beauty
+P01444,17,800000,4,Fitness/Sports/Outdoors
+P01445,17,250000,5,Liquor/Alcohol
+P01446,17,100000,10,Health/Wellness
+P01447,17,350000,10,Fitness/Sports/Outdoors
+P01448,17,75000,5,Food and Beverage
+P01449,17,50000,20,Pet Products
+P01450,17,200000,10,Food and Beverage
+P01451,17,250000,5,Lifestyle/Home
+P01452,17,250000,6,Food and Beverage
+P01453,17,300000,10,Children/Education
+P01454,17,500000,5,Food and Beverage
+P01455,17,250000,5,Fitness/Sports/Outdoors
+P01456,17,100000,15,Food and Beverage
+P01457,17,500000,5,Pet Products
+P01458,17,300000,5,Food and Beverage
+P01459,17,200000,5,Health/Wellness
+P01460,17,200000,8,Food and Beverage
+P01461,17,50000,10,Health/Wellness
+P01462,17,200000,20,Food and Beverage
+P01463,17,50000,12,Fitness/Sports/Outdoors
+P01464,17,150000,10,Food and Beverage
+P01465,17,250000,10,Fashion/Beauty
+P01466,17,200000,5,Media/Entertainment
+P01467,17,250000,15,Media/Entertainment
+P01468,17,250000,20,Media/Entertainment
+P01469,17,150000,10,Media/Entertainment
+P01470,17,150000,10,Lifestyle/Home
+P01471,17,350000,5,Health/Wellness
+P01472,17,150000,10,Fitness/Sports/Outdoors
+P01473,17,250000,2.5,Lifestyle/Home
+P01474,17,225000,10,Media/Entertainment
+P01475,17,150000,10,Media/Entertainment
+P01476,17,75000,10,Food and Beverage
+P01477,17,70000,25,Children/Education
+P01478,17,300000,7.5,Electronics
+P01479,17,200000,5,Lifestyle/Home
+P01480,17,150000,10,Uncertain/Other
+P01481,17,250000,2.5,Technology/Software
+P01482,17,,,Fitness/Sports/Outdoors
+P01483,17,,,Lifestyle/Home
+P01484,17,,,Electronics
+P01485,17,,,Lifestyle/Home
