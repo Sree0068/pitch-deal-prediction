@@ -97,7 +97,8 @@ repository cannot reproduce the outcome join without this file.
 | Frozen prompts and model settings | `data/derived/frozen/prompts.json`, `settings.json` |
 | Prompt/settings/map hashes | `data/derived/frozen/freeze.json` |
 | Progress log and confirmed decisions | `plan.md` (Progress log) |
-| Known mistakes and lessons | `mistakes.md` |
+| Error analysis | [error_analysis.md](error-analysis/error_analysis.md) |
+| Mistake log | [mistakes.md](error-analysis/mistakes.md) |
 | Final scores and calibration | `results/table_final_*` |
 | Repeat scores and calibration | `results/table_final_*_repeat.csv` |
 | Bootstrap (3 Dec and repeat) | `results/table_final_bootstrap*.csv` |
