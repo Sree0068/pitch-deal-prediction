@@ -1,0 +1,195 @@
+{
+  "frozen_at_utc": "2026-12-03T16:04:19+00:00",
+  "status": "frozen-before-test-scoring",
+  "split": {
+    "definition": {
+      "train": "seasons 1-10",
+      "validation": "seasons 11-12",
+      "test": "seasons 13-15",
+      "out_of_scope": "seasons 16-17"
+    },
+    "counts": {
+      "train": 895,
+      "validation": 196,
+      "test": 270
+    },
+    "test_ids_count": 270,
+    "test_ids_sha256": "77ef9ffef45012a131a09ba11b7386c5b79a6efc79fb38d6689f395049df0739",
+    "split_check_table": "results/table_baseline_split_check.csv",
+    "test_ids_verified_against": "data/derived/map_s1_15.csv",
+    "test_ids_verified": true
+  },
+  "inputs": [
+    "Original Ask Amount",
+    "Original Offered Equity",
+    "Industry"
+  ],
+  "excluded_from_inputs": [
+    "Season Number (split only)",
+    "pitch_id (matching only)",
+    "Got Deal and all post-decision fields"
+  ],
+  "outcome": {
+    "column": "Got Deal",
+    "source": "C:\\Users\\Sree\\Desktop\\AI Assignment\\Shark_Tank_US_dataset_with_pitch_id.csv",
+    "source_sha256": "1c9c65a8a70ea49a3b6b5621c35d012344120dcb0326898b29a707aa2391a2a3",
+    "training_rows_only_csv": "data/derived/training_outcomes.csv",
+    "training_rows_only_sha256": "4773e4eb0e38285d09c2a46607b8f1b9111af21d4f9338f4baef75e60ae2f150",
+    "coding_observed": "training values are 0 and 1 only; no missing",
+    "coding_check_table": "results/table_training_outcome_check.csv"
+  },
+  "training_summary": {
+    "n": 895,
+    "deals": 505,
+    "no_deals": 390,
+    "deal_rate": 0.5642458100558659,
+    "majority_class": 1
+  },
+  "preprocessing": {
+    "ask_mean": 280309.49720670393,
+    "ask_sd": 400446.8862168275,
+    "equity_mean": 15.186033519553073,
+    "equity_sd": 9.148210767395257,
+    "numeric_transform": "(x - training mean) / training SD; SD uses ddof=0",
+    "industry_categories": [
+      "Automotive",
+      "Business Services",
+      "Children/Education",
+      "Electronics",
+      "Fashion/Beauty",
+      "Fitness/Sports/Outdoors",
+      "Food and Beverage",
+      "Green/CleanTech",
+      "Health/Wellness",
+      "Lifestyle/Home",
+      "Liquor/Alcohol",
+      "Media/Entertainment",
+      "Pet Products",
+      "Technology/Software",
+      "Travel",
+      "Uncertain/Other"
+    ],
+    "industry_reference": "Automotive",
+    "industry_dummy_categories": [
+      "Business Services",
+      "Children/Education",
+      "Electronics",
+      "Fashion/Beauty",
+      "Fitness/Sports/Outdoors",
+      "Food and Beverage",
+      "Green/CleanTech",
+      "Health/Wellness",
+      "Lifestyle/Home",
+      "Liquor/Alcohol",
+      "Media/Entertainment",
+      "Pet Products",
+      "Technology/Software",
+      "Travel",
+      "Uncertain/Other"
+    ],
+    "unseen_industry_rule": "all dummies 0 (reference category)",
+    "unseen_validation": [],
+    "unseen_test": []
+  },
+  "model": {
+    "software": "statsmodels 0.15.0",
+    "model": "Logit",
+    "penalty": "none",
+    "intercept": true,
+    "method": "newton",
+    "maxiter": 200,
+    "tol": 1e-08,
+    "converged": true,
+    "iterations": 5,
+    "nobs": 895,
+    "df_model": 17,
+    "df_resid": 877,
+    "log_likelihood": -599.404091218991,
+    "tuning": "none",
+    "validation_used_for_tuning": false
+  },
+  "threshold": 0.5,
+  "majority_rule": {
+    "probability": 0.5642458100558659,
+    "classification": 1,
+    "threshold_applied": false
+  },
+  "coefficients": {
+    "terms": [
+      "const",
+      "ask_z",
+      "equity_z",
+      "ind_Business Services",
+      "ind_Children/Education",
+      "ind_Electronics",
+      "ind_Fashion/Beauty",
+      "ind_Fitness/Sports/Outdoors",
+      "ind_Food and Beverage",
+      "ind_Green/CleanTech",
+      "ind_Health/Wellness",
+      "ind_Lifestyle/Home",
+      "ind_Liquor/Alcohol",
+      "ind_Media/Entertainment",
+      "ind_Pet Products",
+      "ind_Technology/Software",
+      "ind_Travel",
+      "ind_Uncertain/Other"
+    ],
+    "values": [
+      0.9792018753381551,
+      -0.2176171460079545,
+      -0.2459954352817613,
+      -1.5310356045561058,
+      -0.6913753895763003,
+      -1.3318099329699318,
+      -0.8721323797106448,
+      -0.6751183669176186,
+      -0.685739226653702,
+      -0.7072129039513168,
+      -0.745376185949037,
+      -0.5131357394562294,
+      -0.3963224486481898,
+      -0.3707429159053002,
+      -0.7559878306411584,
+      -0.8765243817389583,
+      -1.015850500022069,
+      -0.9249957017745398
+    ]
+  },
+  "source_files": {
+    "prediction_input": {
+      "path": "C:\\Users\\Sree\\my-analysis\\data\\raw\\Shark_Tank_prediction_inputs_with_season.csv",
+      "sha256": "6671c0768dd473a7a54d9bddae13e3d4dc4e44bd090e18d6dfdbce5e2afc9036"
+    },
+    "frozen_split_map": {
+      "path": "C:\\Users\\Sree\\my-analysis\\data\\derived\\map_s1_15.csv",
+      "sha256": "e13916042a896454992098a9d68721da1fc8a114b5de23b27f89faf46904d60b"
+    },
+    "training_outcomes": {
+      "path": "C:\\Users\\Sree\\my-analysis\\data\\derived\\training_outcomes.csv",
+      "sha256": "4773e4eb0e38285d09c2a46607b8f1b9111af21d4f9338f4baef75e60ae2f150"
+    },
+    "outcome_working_copy": {
+      "path": "C:\\Users\\Sree\\Desktop\\AI Assignment\\Shark_Tank_US_dataset_with_pitch_id.csv",
+      "sha256": "1c9c65a8a70ea49a3b6b5621c35d012344120dcb0326898b29a707aa2391a2a3"
+    }
+  },
+  "outputs": {
+    "logistic": {
+      "path": "C:\\Users\\Sree\\my-analysis\\data\\derived\\baseline_logistic_test.csv",
+      "sha256": "c213bae7e9f497249641da003e9a0749109f142404820e9bf271a5852595629c",
+      "n_rows": 270
+    },
+    "majority": {
+      "path": "C:\\Users\\Sree\\my-analysis\\data\\derived\\baseline_majority_test.csv",
+      "sha256": "d0d7b8dc047b6e65c56dcc83f2cf9ff01a01129c3bc4d599cc3e3dda50b3fec3",
+      "n_rows": 270
+    }
+  },
+  "notes": [
+    "Predictions were saved before any test outcome was joined.",
+    "No test outcome was selected, joined, inspected, summarised or scored.",
+    "Validation split was not used because no tuning was specified.",
+    "Gemini judge calls were skipped."
+  ]
+}

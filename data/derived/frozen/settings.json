@@ -1,0 +1,36 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "provider": "google-ai-studio",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+  "model_access_verified": true,
+  "judges": [
+    "growth",
+    "value",
+    "commercial_fit",
+    "neutral"
+  ],
+  "temperature": "unset; provider defaults used",
+  "top_p": "unset; provider defaults used",
+  "max_output_tokens": "unset; provider defaults used",
+  "response_format": "application/json via responseMimeType",
+  "reproducibility_note": "temperature and top_p are not sent, so a rerun is not guaranteed to reproduce the same probabilities",
+  "few_shot_examples": 0,
+  "tools": "not applicable; direct API call, the model has no tool access",
+  "browsing": "not applicable; direct API call",
+  "turns": "single",
+  "batch_size": 20,
+  "max_retries": 3,
+  "decision_threshold": 0.5,
+  "panel_probability": "arithmetic mean of growth, value, commercial_fit",
+  "neutral_judge": "scored separately, never in the panel mean",
+  "shuffle_seed": 20261202,
+  "equity_unit": "percentage points",
+  "equity_unit_evidence": "1481 equity values; min 1, max 100, mode 10 (489 rows), 99.9% above 1, none below 1; consistent with percentage points, not proportions",
+  "ask_unit": "unverified; passed through unchanged",
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20261202,
+    "cluster": "pitch"
+  },
+  "primary_scoring_split": "test (seasons 13-15)"
+}
