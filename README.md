@@ -15,6 +15,10 @@ Four methods are compared on the same frozen test pitches:
 
 The design is prediction and comparison only. It does not support causal claims.
 
+**Optional extension:** The [Reusable AI Panel Workflow](./reusable_workflow/)
+shows how the panel can be applied to another dataset. I tested it on six
+synthetic crowdfunding campaigns using mocked Gemini responses.
+
 ## Status labels
 
 Used throughout the documentation:
